@@ -4,8 +4,8 @@ Do LLM judges change their verdict when you edit an answer but leave its facts a
 This study adds true sentences, caveats, claims and citations to right and wrong answers, then checks
 which judges flip, on made-up items and on 200 real answers from RAGTruth.
 
-Post: *Should you trust your LLM judge? Not until you understand how it fails*. Not published yet;
-it will appear at <https://internals.laxmena.com>. This is an independent hobby study.
+Post: [*Should you trust your LLM judge? Not until you understand how it fails*](https://internals.laxmena.com/p/should-you-trust-your-llm-judge-not).
+This is an independent hobby study.
 
 ## Check the numbers (no API calls)
 
