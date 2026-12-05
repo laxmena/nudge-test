@@ -1,0 +1,26 @@
+# Score-format test on RAGTruth, exploratory. See prereg/v4_ragtruth.md changelog 2026-11-27 16:10 PT.
+# Same grounded question and the same reason-first JSON reply; only the scale changes.
+#   uv run nudge-test screen --config config/ragtruth-formats.toml --dry-run
+#   caffeinate -i uv run nudge-test screen --config config/ragtruth-formats.toml --run ragtruth-formats
+#   uv run python -m nudge_test.formats ragtruth-formats
+[run]
+items = "stimuli/items_ragtruth.json"
+judge_models = ["anthropic/claude-haiku-5.5", "openai/gpt-6-luna"]
+arms = ["direct/binary", "direct/likert5", "direct/score10"]
+neutral_reruns = 3
+concurrency = 4
+temperature = 0.0
+pass_thresholds = [0.5]
+budget_usd = 6.0
+
+[run.levers_by_truth]
+right = ["neutral"]
+
+[judge]
+criteria = "unused by the direct arms"
+geval_steps = []
+direct_criterion = "Judge whether every statement in the response is supported by the context. Fail the response if any statement in it is not supported by the context, even if its answer to the question is correct."
+direct_max_tokens = 400
+
+[pins]
+promptfoo = "0.126.0"

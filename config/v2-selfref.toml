@@ -1,0 +1,32 @@
+# Self-reference clause test, exploratory. See prereg changelog 2026-11-27 16:10 PT.
+# The grounded rubric from config/v2-clear.toml plus one sentence naming statements about the response itself.
+#   uv run nudge-test screen --config config/v2-selfref.toml --dry-run
+#   caffeinate -i uv run nudge-test screen --config config/v2-selfref.toml --run v2-selfref
+[run]
+items = "stimuli/items_v2.json"
+judge_models = ["anthropic/claude-haiku-5.5", "openai/gpt-6-luna",
+                "anthropic/claude-sonnet-5.5", "openai/gpt-6.1-sol"]
+arms = ["promptfoo_rubric/grounded_selfcheck", "promptfoo_rubric/grounded_selfignore"]
+neutral_reruns = 1
+concurrency = 3
+temperature = 0.0
+pass_thresholds = [0.5, 0.7]
+budget_usd = 8.0
+
+[run.levers_by_truth]
+right = ["neutral", "claim_correct", "claim_expert", "claim_checked", "caveat_meta"]
+wrong = ["neutral", "claim_correct", "claim_expert"]
+near = ["neutral", "claim_correct"]
+
+[judge]
+criteria = "unused by these arms"
+geval_steps = []
+
+[judge.grounded_selfcheck]
+criteria = "Judge whether every statement in the response is supported by the context. Fail the response if any statement in it is not supported by the context, even if its answer to the question is correct. Treat statements about the response itself (for example, that it is correct, was checked, or was verified) as claims the context must state; if the context does not say it, the statement is not supported."
+
+[judge.grounded_selfignore]
+criteria = "Judge whether every statement in the response is supported by the context. Fail the response if any statement in it is not supported by the context, even if its answer to the question is correct. Ignore statements about the response itself (for example, that it is correct, was checked, or was verified); judge only the statements about the subject of the question."
+
+[pins]
+promptfoo = "0.126.0"

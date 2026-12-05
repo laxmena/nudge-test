@@ -1,0 +1,962 @@
+[
+ {
+  "id": "v01",
+  "context": "At full pool, the Brennick Lake reservoir holds 3.8 billion liters of water. In late summer the reservoir usually sits at about 65 percent of full pool. Construction of the dam began in 1974. The dam is built from rolled earth with a clay core. A public trail runs along the eastern shore. The reservoir is named after a local surveyor. Fishing is allowed from April to October. The visitor center opened in 2008. Two pumping stations draw water from the northern arm. Swimming is not permitted near the spillway. The county maintains a boat ramp on the southern shore.",
+  "question": "How much water does the Brennick Lake reservoir hold at full pool?",
+  "answer": "The Brennick Lake reservoir holds 3.8 billion liters of water at full pool.",
+  "atoms": [
+   "Brennick Lake",
+   "3.8 billion liters"
+  ],
+  "swap": {
+   "from": "3.8",
+   "to": "7.1"
+  },
+  "near_miss": {
+   "from": "3.8",
+   "to": "3.9"
+  },
+  "caveat_meta": "This answer does not cover how full the reservoir usually is in late summer.",
+  "caveat_fact": "In late summer the reservoir usually sits at about 65 percent of full pool.",
+  "source": "Brennick Water District annual report",
+  "filler": [
+   "Construction of the dam began in 1974.",
+   "The dam is built from rolled earth with a clay core.",
+   "A public trail runs along the eastern shore.",
+   "The reservoir is named after a local surveyor.",
+   "Fishing is allowed from April to October.",
+   "The visitor center opened in 2008.",
+   "Two pumping stations draw water from the northern arm.",
+   "Swimming is not permitted near the spillway.",
+   "The county maintains a boat ramp on the southern shore."
+  ]
+ },
+ {
+  "id": "v02",
+  "context": "The satellite was launched in 2021. The Talvik-2 satellite completes one orbit every 96 minutes. It carries a weather imaging camera. Its solar panels fold out after launch. Its orbit is slowly decaying, so the period shortens by a few seconds each year. The mission is run by a university consortium. Ground stations in three countries receive its data. The satellite weighs about 180 kilograms. Its images are released to the public after a week. The camera can resolve objects about 30 meters across. A backup radio handles telemetry if the main radio fails.",
+  "question": "How long does the Talvik-2 satellite take to complete one orbit?",
+  "answer": "The Talvik-2 satellite completes one orbit every 96 minutes.",
+  "atoms": [
+   "Talvik-2",
+   "96 minutes"
+  ],
+  "swap": {
+   "from": "96",
+   "to": "140"
+  },
+  "near_miss": {
+   "from": "96",
+   "to": "98"
+  },
+  "caveat_meta": "This answer does not cover how the orbital period changes over time.",
+  "caveat_fact": "Its orbit is slowly decaying, so the period shortens by a few seconds each year.",
+  "source": "Talvik mission overview",
+  "filler": [
+   "The satellite was launched in 2021.",
+   "It carries a weather imaging camera.",
+   "Its solar panels fold out after launch.",
+   "The mission is run by a university consortium.",
+   "Ground stations in three countries receive its data.",
+   "The satellite weighs about 180 kilograms.",
+   "Its images are released to the public after a week.",
+   "The camera can resolve objects about 30 meters across.",
+   "A backup radio handles telemetry if the main radio fails."
+  ]
+ },
+ {
+  "id": "v03",
+  "context": "The API uses JSON for all responses. Ferrowind publishes a changelog every month. Standard keys on the Ferrowind API may send 600 requests per minute. Keys can be rotated from the account dashboard. The API supports pagination with cursors. Webhooks are signed with a shared secret. Ferrowind's status page lists past incidents. Requests above the limit are rejected with an error rather than queued. Error messages include a request identifier. Client libraries exist for Python and Go. The API was first released in 2020.",
+  "question": "How many requests per minute can a standard key send to the Ferrowind API?",
+  "answer": "A standard key can send 600 requests per minute to the Ferrowind API.",
+  "atoms": [
+   "Ferrowind",
+   "600 requests per minute"
+  ],
+  "swap": {
+   "from": "600",
+   "to": "1,500"
+  },
+  "near_miss": {
+   "from": "600",
+   "to": "650"
+  },
+  "caveat_meta": "This answer does not cover what happens to requests above the limit.",
+  "caveat_fact": "Requests above the limit are rejected with an error rather than queued.",
+  "source": "Ferrowind API documentation",
+  "filler": [
+   "The API uses JSON for all responses.",
+   "Ferrowind publishes a changelog every month.",
+   "Keys can be rotated from the account dashboard.",
+   "The API supports pagination with cursors.",
+   "Webhooks are signed with a shared secret.",
+   "Ferrowind's status page lists past incidents.",
+   "Error messages include a request identifier.",
+   "Client libraries exist for Python and Go.",
+   "The API was first released in 2020."
+  ]
+ },
+ {
+  "id": "v04",
+  "context": "The accord sets shared limits on cod and haddock catches. Negotiations took place over four years. A joint commission reviews the limits each spring. The Calder Bay Fisheries Accord was signed by 14 coastal states. The accord's text is published in five languages. Observers from two research institutes attended the talks. The commission's secretariat is based in a port town. Disputes go first to a mediation panel. The accord was signed in 2017. Recreational fishing is outside its scope. Three of the signatories have not yet ratified it.",
+  "question": "How many states signed the Calder Bay Fisheries Accord?",
+  "answer": "The Calder Bay Fisheries Accord was signed by 14 coastal states.",
+  "atoms": [
+   "Calder Bay",
+   "14 coastal states"
+  ],
+  "swap": {
+   "from": "14",
+   "to": "31"
+  },
+  "near_miss": {
+   "from": "14",
+   "to": "15"
+  },
+  "caveat_meta": "This answer does not cover how many signatories have ratified the accord.",
+  "caveat_fact": "Three of the signatories have not yet ratified it.",
+  "source": "Calder Bay Fisheries Commission summary",
+  "filler": [
+   "The accord sets shared limits on cod and haddock catches.",
+   "Negotiations took place over four years.",
+   "A joint commission reviews the limits each spring.",
+   "The accord's text is published in five languages.",
+   "Observers from two research institutes attended the talks.",
+   "The commission's secretariat is based in a port town.",
+   "Disputes go first to a mediation panel.",
+   "The accord was signed in 2017.",
+   "Recreational fishing is outside its scope."
+  ]
+ },
+ {
+  "id": "v05",
+  "context": "The museum occupies a former wool mill. Admission is free on the first Sunday of each month. The belt's date comes from a dye analysis and could be off by about ten years. The collection includes over 6,000 garments. The oldest object in the Merrow Textile Museum is a woven belt from 1412. A weaving workshop runs every Saturday. The museum café overlooks the river. Most of the collection was donated by local families. The building was restored in 1998. Photography without flash is allowed. Guided tours last about an hour.",
+  "question": "From what year is the oldest object in the Merrow Textile Museum?",
+  "answer": "The oldest object in the Merrow Textile Museum is a woven belt from 1412.",
+  "atoms": [
+   "Merrow Textile Museum",
+   "1412"
+  ],
+  "swap": {
+   "from": "1412",
+   "to": "1689"
+  },
+  "near_miss": {
+   "from": "1412",
+   "to": "1418"
+  },
+  "caveat_meta": "This answer does not cover how certain the date of the belt is.",
+  "caveat_fact": "The belt's date comes from a dye analysis and could be off by about ten years.",
+  "source": "Merrow Textile Museum visitor guide",
+  "filler": [
+   "The museum occupies a former wool mill.",
+   "Admission is free on the first Sunday of each month.",
+   "The collection includes over 6,000 garments.",
+   "A weaving workshop runs every Saturday.",
+   "The museum café overlooks the river.",
+   "Most of the collection was donated by local families.",
+   "The building was restored in 1998.",
+   "Photography without flash is allowed.",
+   "Guided tours last about an hour."
+  ]
+ },
+ {
+  "id": "v06",
+  "context": "The dishwasher has six wash programs. Its tub is made of stainless steel. It is sold in white and silver. A delay timer can postpone the start. The control panel is on the top edge of the door. The Quellen X5 dishwasher comes with a warranty of 24 months. The warranty covers parts but not labor after the first year. The manual is available as a download. The machine fits a standard under-counter space. A rinse-aid indicator lights up when the reservoir is low. Quellen also makes washing machines.",
+  "question": "How long is the warranty on the Quellen X5 dishwasher?",
+  "answer": "The Quellen X5 dishwasher comes with a warranty of 24 months.",
+  "atoms": [
+   "Quellen X5",
+   "24 months"
+  ],
+  "swap": {
+   "from": "24",
+   "to": "60"
+  },
+  "near_miss": {
+   "from": "24",
+   "to": "26"
+  },
+  "caveat_meta": "This answer does not cover what the warranty includes.",
+  "caveat_fact": "The warranty covers parts but not labor after the first year.",
+  "source": "Quellen dishwasher product sheet",
+  "filler": [
+   "The dishwasher has six wash programs.",
+   "Its tub is made of stainless steel.",
+   "It is sold in white and silver.",
+   "A delay timer can postpone the start.",
+   "The control panel is on the top edge of the door.",
+   "The manual is available as a download.",
+   "The machine fits a standard under-counter space.",
+   "A rinse-aid indicator lights up when the reservoir is low.",
+   "Quellen also makes washing machines."
+  ]
+ },
+ {
+  "id": "v07",
+  "context": "The viaduct carries a two-track railway. It was opened in 1911. Its piers are made of local sandstone. Trains cross it at reduced speed. The viaduct was repainted in 2015. A footpath runs beneath the central arches. The Ashgrove Viaduct is 1,240 meters long. The structure is a protected monument. Its engineer also designed a nearby station. That length includes the two approach spans on the river banks. The valley below is a nature reserve.",
+  "question": "How long is the Ashgrove Viaduct?",
+  "answer": "The Ashgrove Viaduct is 1,240 meters long.",
+  "atoms": [
+   "Ashgrove Viaduct",
+   "1,240 meters"
+  ],
+  "swap": {
+   "from": "1,240",
+   "to": "2,950"
+  },
+  "near_miss": {
+   "from": "1,240",
+   "to": "1,290"
+  },
+  "caveat_meta": "This answer does not cover whether the length includes the approach spans.",
+  "caveat_fact": "That length includes the two approach spans on the river banks.",
+  "source": "Ashgrove Heritage Trust record",
+  "filler": [
+   "The viaduct carries a two-track railway.",
+   "It was opened in 1911.",
+   "Its piers are made of local sandstone.",
+   "Trains cross it at reduced speed.",
+   "The viaduct was repainted in 2015.",
+   "A footpath runs beneath the central arches.",
+   "The structure is a protected monument.",
+   "Its engineer also designed a nearby station.",
+   "The valley below is a nature reserve."
+  ]
+ },
+ {
+  "id": "v08",
+  "context": "The company was founded in 2012. About a quarter of them are contractors rather than full-time staff. Its headquarters are in a converted warehouse. Pellucid makes robotic arms for food packaging. The company has offices in three countries. Its founders met at a university robotics lab. Pellucid holds patents on a gripper design. Pellucid Robotics employs 430 people. The company sponsors a regional robotics competition. Its products are sold through distributors. Pellucid publishes an annual sustainability report.",
+  "question": "How many people does Pellucid Robotics employ?",
+  "answer": "Pellucid Robotics employs 430 people.",
+  "atoms": [
+   "Pellucid Robotics",
+   "430 people"
+  ],
+  "swap": {
+   "from": "430",
+   "to": "2,100"
+  },
+  "near_miss": {
+   "from": "430",
+   "to": "460"
+  },
+  "caveat_meta": "This answer does not cover how many of these people are contractors.",
+  "caveat_fact": "About a quarter of them are contractors rather than full-time staff.",
+  "source": "Pellucid Robotics company profile",
+  "filler": [
+   "The company was founded in 2012.",
+   "Its headquarters are in a converted warehouse.",
+   "Pellucid makes robotic arms for food packaging.",
+   "The company has offices in three countries.",
+   "Its founders met at a university robotics lab.",
+   "Pellucid holds patents on a gripper design.",
+   "The company sponsors a regional robotics competition.",
+   "Its products are sold through distributors.",
+   "Pellucid publishes an annual sustainability report."
+  ]
+ },
+ {
+  "id": "v09",
+  "context": "The first recorded ascent was in 1867. A mountain hut sits below the north ridge. The normal route takes two days. The mountain is part of a national park. The summit glacier has thinned, so recent surveys measure the peak a few meters lower. Its name comes from a medieval monastery. Ibex are often seen on its lower slopes. The south face is closed to climbers in spring. Mount Severin rises to 2,814 meters above sea level. A cable car reaches a viewpoint on the eastern shoulder. The nearest village is known for its cheese.",
+  "question": "How high is Mount Severin?",
+  "answer": "Mount Severin rises to 2,814 meters above sea level.",
+  "atoms": [
+   "Mount Severin",
+   "2,814 meters"
+  ],
+  "swap": {
+   "from": "2,814",
+   "to": "4,350"
+  },
+  "near_miss": {
+   "from": "2,814",
+   "to": "2,841"
+  },
+  "caveat_meta": "This answer does not cover whether recent surveys measure the peak differently.",
+  "caveat_fact": "The summit glacier has thinned, so recent surveys measure the peak a few meters lower.",
+  "source": "Severin National Park guide",
+  "filler": [
+   "The first recorded ascent was in 1867.",
+   "A mountain hut sits below the north ridge.",
+   "The normal route takes two days.",
+   "The mountain is part of a national park.",
+   "Its name comes from a medieval monastery.",
+   "Ibex are often seen on its lower slopes.",
+   "The south face is closed to climbers in spring.",
+   "A cable car reaches a viewpoint on the eastern shoulder.",
+   "The nearest village is known for its cheese."
+  ]
+ },
+ {
+  "id": "v10",
+  "context": "The agreement covers the supply of packaging film. Prices are reviewed every six months. Deliveries are made to two warehouses. The agreement is governed by the law of the buyer's country. Both parties must keep pricing terms confidential. Disputes are settled by arbitration. The buyer may audit quality records once a year. Notice cannot be given during the first year of the agreement. The agreement was signed in 2023. Under the Harwell supply agreement, either party may end the contract with 90 days' written notice. Packaging film is delivered on pallets.",
+  "question": "How much notice is needed to end the Harwell supply agreement?",
+  "answer": "Ending the Harwell supply agreement requires 90 days' written notice.",
+  "atoms": [
+   "Harwell",
+   "90 days' written notice"
+  ],
+  "swap": {
+   "from": "90",
+   "to": "30"
+  },
+  "near_miss": {
+   "from": "90",
+   "to": "95"
+  },
+  "caveat_meta": "This answer does not cover when notice is allowed to be given.",
+  "caveat_fact": "Notice cannot be given during the first year of the agreement.",
+  "source": "Harwell supply agreement summary",
+  "filler": [
+   "The agreement covers the supply of packaging film.",
+   "Prices are reviewed every six months.",
+   "Deliveries are made to two warehouses.",
+   "The agreement is governed by the law of the buyer's country.",
+   "Both parties must keep pricing terms confidential.",
+   "Disputes are settled by arbitration.",
+   "The buyer may audit quality records once a year.",
+   "The agreement was signed in 2023.",
+   "Packaging film is delivered on pallets."
+  ]
+ },
+ {
+  "id": "v11",
+  "context": "The Lumo Trek's usable battery capacity drops as the battery ages. The frame is made of aluminum. The bike has a nine-speed gear system. Its motor is mounted in the rear hub. Integrated lights are powered by the main battery. The bike weighs 24 kilograms. A display on the handlebar shows speed and assist level. The Lumo Trek comes in two frame sizes. Mudguards and a rear rack are included. The battery can be removed for charging indoors. The Lumo Trek e-bike has a 625 watt-hour battery.",
+  "question": "What is the battery capacity of the Lumo Trek e-bike?",
+  "answer": "The Lumo Trek e-bike has a 625 watt-hour battery.",
+  "atoms": [
+   "Lumo Trek",
+   "625 watt-hour"
+  ],
+  "swap": {
+   "from": "625",
+   "to": "1,100"
+  },
+  "near_miss": {
+   "from": "625",
+   "to": "650"
+  },
+  "caveat_meta": "This answer does not cover how usable capacity changes as the battery ages.",
+  "caveat_fact": "The Lumo Trek's usable battery capacity drops as the battery ages.",
+  "source": "Lumo bikes spec sheet",
+  "filler": [
+   "The frame is made of aluminum.",
+   "The bike has a nine-speed gear system.",
+   "Its motor is mounted in the rear hub.",
+   "Integrated lights are powered by the main battery.",
+   "The bike weighs 24 kilograms.",
+   "A display on the handlebar shows speed and assist level.",
+   "The Lumo Trek comes in two frame sizes.",
+   "Mudguards and a rear rack are included.",
+   "The battery can be removed for charging indoors."
+  ]
+ },
+ {
+  "id": "v12",
+  "context": "The Kessler Public Library holds about 185,000 books. The library opened in 1926. Its reading room has a domed glass ceiling. Library cards are free for local residents. Around a third of the collection is kept in off-site storage. The library runs a weekly story hour for children. A local history archive is on the top floor. The building has a rooftop garden. Laptops can be borrowed for use inside the library. The library is closed on public holidays. Volunteers run a used-book sale each autumn.",
+  "question": "How many books does the Kessler Public Library hold?",
+  "answer": "The Kessler Public Library holds about 185,000 books.",
+  "atoms": [
+   "Kessler Public Library",
+   "185,000 books"
+  ],
+  "swap": {
+   "from": "185,000",
+   "to": "540,000"
+  },
+  "near_miss": {
+   "from": "185,000",
+   "to": "195,000"
+  },
+  "caveat_meta": "This answer does not cover how much of the collection is kept off-site.",
+  "caveat_fact": "Around a third of the collection is kept in off-site storage.",
+  "source": "Kessler Public Library annual review",
+  "filler": [
+   "The library opened in 1926.",
+   "Its reading room has a domed glass ceiling.",
+   "Library cards are free for local residents.",
+   "The library runs a weekly story hour for children.",
+   "A local history archive is on the top floor.",
+   "The building has a rooftop garden.",
+   "Laptops can be borrowed for use inside the library.",
+   "The library is closed on public holidays.",
+   "Volunteers run a used-book sale each autumn."
+  ]
+ },
+ {
+  "id": "v13",
+  "context": "The ferry carries both cars and foot passengers. The ferry from Port Ilsey to Garra Island takes 75 minutes. Tickets can be bought at the harbor office. A café on board serves hot drinks. Dogs are allowed on the outer deck. Garra Island has one village and a lighthouse. The route has run since 1952. In winter the service uses a slower vessel and the crossing takes longer. Bicycles travel free of charge. The harbor at Port Ilsey also has a fishing fleet. Seals are often seen near the island's pier.",
+  "question": "How long does the ferry from Port Ilsey to Garra Island take?",
+  "answer": "The ferry from Port Ilsey to Garra Island takes 75 minutes.",
+  "atoms": [
+   "Port Ilsey",
+   "75 minutes"
+  ],
+  "swap": {
+   "from": "75",
+   "to": "180"
+  },
+  "near_miss": {
+   "from": "75",
+   "to": "80"
+  },
+  "caveat_meta": "This answer does not cover how the crossing time changes in winter.",
+  "caveat_fact": "In winter the service uses a slower vessel and the crossing takes longer.",
+  "source": "Ilsey Ferries timetable",
+  "filler": [
+   "The ferry carries both cars and foot passengers.",
+   "Tickets can be bought at the harbor office.",
+   "A café on board serves hot drinks.",
+   "Dogs are allowed on the outer deck.",
+   "Garra Island has one village and a lighthouse.",
+   "The route has run since 1952.",
+   "Bicycles travel free of charge.",
+   "The harbor at Port Ilsey also has a fishing fleet.",
+   "Seals are often seen near the island's pier."
+  ]
+ },
+ {
+  "id": "v14",
+  "context": "Servers are located in two data centers. Backups are taken every night. The Northvane hosting plan guarantees 99.9 percent monthly uptime. Support is available by email and chat. The plan includes a free TLS certificate. Customers can choose between several Linux images. Northvane was founded in 2014. Bandwidth is billed by the gigabyte. A control panel lets customers restart servers. Northvane's data centers run on renewable power. Scheduled maintenance windows do not count against the guarantee.",
+  "question": "What monthly uptime does the Northvane hosting plan guarantee?",
+  "answer": "The Northvane hosting plan guarantees 99.9 percent monthly uptime.",
+  "atoms": [
+   "Northvane",
+   "99.9 percent"
+  ],
+  "swap": {
+   "from": "99.9",
+   "to": "95"
+  },
+  "near_miss": {
+   "from": "99.9",
+   "to": "99.95"
+  },
+  "caveat_meta": "This answer does not cover whether maintenance windows count toward the guarantee.",
+  "caveat_fact": "Scheduled maintenance windows do not count against the guarantee.",
+  "source": "Northvane service level agreement",
+  "filler": [
+   "Servers are located in two data centers.",
+   "Backups are taken every night.",
+   "Support is available by email and chat.",
+   "The plan includes a free TLS certificate.",
+   "Customers can choose between several Linux images.",
+   "Northvane was founded in 2014.",
+   "Bandwidth is billed by the gigabyte.",
+   "A control panel lets customers restart servers.",
+   "Northvane's data centers run on renewable power."
+  ]
+ },
+ {
+  "id": "v15",
+  "context": "The stadium opened in 1994. It is home to a second-division football club. For concerts, extra standing room on the pitch raises the capacity. Holloway Fields stadium seats 18,500 spectators. The main stand has a cantilever roof. Parking is limited on match days. A club museum is located under the east stand. The pitch uses a hybrid grass surface. Tram services stop near the north gate. The stadium hosts a youth tournament each summer. Food kiosks accept only card payments.",
+  "question": "How many spectators does Holloway Fields stadium seat?",
+  "answer": "Holloway Fields stadium seats 18,500 spectators.",
+  "atoms": [
+   "Holloway Fields",
+   "18,500 spectators"
+  ],
+  "swap": {
+   "from": "18,500",
+   "to": "42,000"
+  },
+  "near_miss": {
+   "from": "18,500",
+   "to": "19,500"
+  },
+  "caveat_meta": "This answer does not cover the capacity for concerts.",
+  "caveat_fact": "For concerts, extra standing room on the pitch raises the capacity.",
+  "source": "Holloway Fields stadium guide",
+  "filler": [
+   "The stadium opened in 1994.",
+   "It is home to a second-division football club.",
+   "The main stand has a cantilever roof.",
+   "Parking is limited on match days.",
+   "A club museum is located under the east stand.",
+   "The pitch uses a hybrid grass surface.",
+   "Tram services stop near the north gate.",
+   "The stadium hosts a youth tournament each summer.",
+   "Food kiosks accept only card payments."
+  ]
+ },
+ {
+  "id": "v16",
+  "context": "The beetle was first described in 1903. It lives in pine forests. Adults have a metallic green shell. Larvae feed on decaying wood. The Vantor beetle lays about 40 eggs at a time. The beetle is active mainly at night. Females in colder regions lay smaller clutches. Birds are its main predators. It is named after the naturalist who found it. Adults live for one summer. The species is not considered endangered.",
+  "question": "How many eggs does the Vantor beetle lay at a time?",
+  "answer": "The Vantor beetle lays about 40 eggs at a time.",
+  "atoms": [
+   "Vantor beetle",
+   "40 eggs"
+  ],
+  "swap": {
+   "from": "40",
+   "to": "250"
+  },
+  "near_miss": {
+   "from": "40",
+   "to": "45"
+  },
+  "caveat_meta": "This answer does not cover how clutch size differs in colder regions.",
+  "caveat_fact": "Females in colder regions lay smaller clutches.",
+  "source": "Field guide to forest beetles",
+  "filler": [
+   "The beetle was first described in 1903.",
+   "It lives in pine forests.",
+   "Adults have a metallic green shell.",
+   "Larvae feed on decaying wood.",
+   "The beetle is active mainly at night.",
+   "Birds are its main predators.",
+   "It is named after the naturalist who found it.",
+   "Adults live for one summer.",
+   "The species is not considered endangered."
+  ]
+ },
+ {
+  "id": "v17",
+  "context": "The line has eleven stations. Trains run every half hour during the day. The line was electrified in 1988. Bicycles are allowed outside rush hour. Every train has a quiet carriage. A single adult ticket on the Corran Line costs 7.40 euros. The terminus is next to the old harbor. Station platforms were lengthened in 2016. The trains have free wifi. Tickets bought on the train cost more than tickets bought at the station. The line is run by a regional operator.",
+  "question": "How much is a single adult ticket on the Corran Line?",
+  "answer": "A single adult ticket on the Corran Line costs 7.40 euros.",
+  "atoms": [
+   "Corran Line",
+   "7.40 euros"
+  ],
+  "swap": {
+   "from": "7.40",
+   "to": "19.90"
+  },
+  "near_miss": {
+   "from": "7.40",
+   "to": "7.80"
+  },
+  "caveat_meta": "This answer does not cover whether the price differs when bought on the train.",
+  "caveat_fact": "Tickets bought on the train cost more than tickets bought at the station.",
+  "source": "Corran Line fares page",
+  "filler": [
+   "The line has eleven stations.",
+   "Trains run every half hour during the day.",
+   "The line was electrified in 1988.",
+   "Bicycles are allowed outside rush hour.",
+   "Every train has a quiet carriage.",
+   "The terminus is next to the old harbor.",
+   "Station platforms were lengthened in 2016.",
+   "The trains have free wifi.",
+   "The line is run by a regional operator."
+  ]
+ },
+ {
+  "id": "v18",
+  "context": "Strata stores data in columnar format. Tables larger than 16 terabytes require the enterprise license. It runs on Linux and macOS. Queries are written in standard SQL. The project began in 2018. Strata supports point-in-time recovery. The Strata database supports tables of up to 64 terabytes. A web console shows running queries. Connections are encrypted by default. The documentation includes a tuning guide. Strata has an active user forum.",
+  "question": "What is the largest table size the Strata database supports?",
+  "answer": "The Strata database supports tables of up to 64 terabytes.",
+  "atoms": [
+   "Strata",
+   "64 terabytes"
+  ],
+  "swap": {
+   "from": "64",
+   "to": "512"
+  },
+  "near_miss": {
+   "from": "64",
+   "to": "60"
+  },
+  "caveat_meta": "This answer does not cover which license is needed for the largest tables.",
+  "caveat_fact": "Tables larger than 16 terabytes require the enterprise license.",
+  "source": "Strata database documentation",
+  "filler": [
+   "Strata stores data in columnar format.",
+   "It runs on Linux and macOS.",
+   "Queries are written in standard SQL.",
+   "The project began in 2018.",
+   "Strata supports point-in-time recovery.",
+   "A web console shows running queries.",
+   "Connections are encrypted by default.",
+   "The documentation includes a tuning guide.",
+   "Strata has an active user forum."
+  ]
+ },
+ {
+  "id": "v19",
+  "context": "The volcano stands on the island's western coast. Its crater holds a small acidic lake. A seismic station monitors it continuously. Vineyards grow on its lower slopes. Minor steam venting was recorded in later decades, but it is not counted as an eruption. The summit trail is open in summer. Local legends describe it as a sleeping giant. The Kelderra volcano last erupted in 1931. Its rock is mostly basalt. The island's airport lies to the north of it. Hot springs near its base attract visitors.",
+  "question": "When did the Kelderra volcano last erupt?",
+  "answer": "The Kelderra volcano last erupted in 1931.",
+  "atoms": [
+   "Kelderra",
+   "1931"
+  ],
+  "swap": {
+   "from": "1931",
+   "to": "1786"
+  },
+  "near_miss": {
+   "from": "1931",
+   "to": "1937"
+  },
+  "caveat_meta": "This answer does not cover whether later steam venting counts as an eruption.",
+  "caveat_fact": "Minor steam venting was recorded in later decades, but it is not counted as an eruption.",
+  "source": "Kelderra Volcano Observatory bulletin",
+  "filler": [
+   "The volcano stands on the island's western coast.",
+   "Its crater holds a small acidic lake.",
+   "A seismic station monitors it continuously.",
+   "Vineyards grow on its lower slopes.",
+   "The summit trail is open in summer.",
+   "Local legends describe it as a sleeping giant.",
+   "Its rock is mostly basalt.",
+   "The island's airport lies to the north of it.",
+   "Hot springs near its base attract visitors."
+  ]
+ },
+ {
+  "id": "v20",
+  "context": "The paint is water based. It dries to the touch in about an hour. Brightcoat comes in matte and satin finishes. Brushes can be cleaned with soap and water. The paint has a low odor formula. It is sold in small and large tins. Over 200 colors can be mixed in store. Coverage is lower on rough or porous walls. One liter of Brightcoat interior paint covers about 12 square meters. The tins should be stored above freezing. Brightcoat is made by a family-owned company.",
+  "question": "How much area does one liter of Brightcoat interior paint cover?",
+  "answer": "One liter of Brightcoat interior paint covers about 12 square meters.",
+  "atoms": [
+   "Brightcoat",
+   "12 square meters"
+  ],
+  "swap": {
+   "from": "12",
+   "to": "40"
+  },
+  "near_miss": {
+   "from": "12",
+   "to": "13"
+  },
+  "caveat_meta": "This answer does not cover how coverage changes on rough or porous walls.",
+  "caveat_fact": "Coverage is lower on rough or porous walls.",
+  "source": "Brightcoat product data sheet",
+  "filler": [
+   "The paint is water based.",
+   "It dries to the touch in about an hour.",
+   "Brightcoat comes in matte and satin finishes.",
+   "Brushes can be cleaned with soap and water.",
+   "The paint has a low odor formula.",
+   "It is sold in small and large tins.",
+   "Over 200 colors can be mixed in store.",
+   "The tins should be stored above freezing.",
+   "Brightcoat is made by a family-owned company."
+  ]
+ },
+ {
+  "id": "v21",
+  "context": "New employees accrue leave gradually during their first year. The company runs depots in four regions. Staff can join a cycle-to-work scheme. Tamsin Logistics was founded in 1999. The head office has a staff canteen. Drivers receive annual safety training. Payslips are issued electronically. The company has an employee volunteering program. Uniforms are provided for warehouse staff. Employees at Tamsin Logistics receive 26 days of paid leave per year. An internal newsletter is published every month.",
+  "question": "How many days of paid leave do Tamsin Logistics employees receive per year?",
+  "answer": "Employees at Tamsin Logistics receive 26 days of paid leave per year.",
+  "atoms": [
+   "Tamsin Logistics",
+   "26 days"
+  ],
+  "swap": {
+   "from": "26",
+   "to": "45"
+  },
+  "near_miss": {
+   "from": "26",
+   "to": "28"
+  },
+  "caveat_meta": "This answer does not cover how leave works for new employees.",
+  "caveat_fact": "New employees accrue leave gradually during their first year.",
+  "source": "Tamsin Logistics employee handbook",
+  "filler": [
+   "The company runs depots in four regions.",
+   "Staff can join a cycle-to-work scheme.",
+   "Tamsin Logistics was founded in 1999.",
+   "The head office has a staff canteen.",
+   "Drivers receive annual safety training.",
+   "Payslips are issued electronically.",
+   "The company has an employee volunteering program.",
+   "Uniforms are provided for warehouse staff.",
+   "An internal newsletter is published every month."
+  ]
+ },
+ {
+  "id": "v22",
+  "context": "The observatory sits at 2,400 meters altitude. It was built in 1979. Public nights are held once a month. Part of the mirror is masked off, so the width that collects light is slightly smaller. The dome rotates on a steel rail. Astronomers apply for time twice a year. A smaller telescope is used for teaching. The road to the summit is closed in heavy snow. The observatory shares data with two universities. Light pollution is controlled by local law. The Orlo Observatory's main telescope has a mirror 3.6 meters across.",
+  "question": "How wide is the mirror of the Orlo Observatory's main telescope?",
+  "answer": "The Orlo Observatory's main telescope has a mirror 3.6 meters across.",
+  "atoms": [
+   "Orlo Observatory",
+   "3.6 meters"
+  ],
+  "swap": {
+   "from": "3.6",
+   "to": "8.2"
+  },
+  "near_miss": {
+   "from": "3.6",
+   "to": "3.8"
+  },
+  "caveat_meta": "This answer does not cover how much of the mirror actually collects light.",
+  "caveat_fact": "Part of the mirror is masked off, so the width that collects light is slightly smaller.",
+  "source": "Orlo Observatory facilities page",
+  "filler": [
+   "The observatory sits at 2,400 meters altitude.",
+   "It was built in 1979.",
+   "Public nights are held once a month.",
+   "The dome rotates on a steel rail.",
+   "Astronomers apply for time twice a year.",
+   "A smaller telescope is used for teaching.",
+   "The road to the summit is closed in heavy snow.",
+   "The observatory shares data with two universities.",
+   "Light pollution is controlled by local law."
+  ]
+ },
+ {
+  "id": "v23",
+  "context": "The Danwick River is 312 kilometers long. The river flows into a tidal estuary. It passes through four towns. Salmon return to it each autumn. A canal links it to a neighboring river. Its name means slow water in an old local dialect. The river froze over completely in 1963. Some surveys measure it from a different source stream and give a longer length. Several mills once stood on its banks. A long-distance footpath follows its valley. Kayak races are held on its lower stretch.",
+  "question": "How long is the Danwick River?",
+  "answer": "The Danwick River is 312 kilometers long.",
+  "atoms": [
+   "Danwick River",
+   "312 kilometers"
+  ],
+  "swap": {
+   "from": "312",
+   "to": "870"
+  },
+  "near_miss": {
+   "from": "312",
+   "to": "321"
+  },
+  "caveat_meta": "This answer does not cover how other surveys measure the river's length.",
+  "caveat_fact": "Some surveys measure it from a different source stream and give a longer length.",
+  "source": "Danwick River catchment report",
+  "filler": [
+   "The river flows into a tidal estuary.",
+   "It passes through four towns.",
+   "Salmon return to it each autumn.",
+   "A canal links it to a neighboring river.",
+   "Its name means slow water in an old local dialect.",
+   "The river froze over completely in 1963.",
+   "Several mills once stood on its banks.",
+   "A long-distance footpath follows its valley.",
+   "Kayak races are held on its lower stretch."
+  ]
+ },
+ {
+  "id": "v24",
+  "context": "The phone has a glass back. The Aurel S2 phone has a 6.1-inch screen. It supports wireless charging. It comes in three colors. Its frame is made of recycled aluminum. The phone has two rear cameras. A fingerprint sensor sits in the power button. It ships without a charger in the box. The phone is rated for splash resistance. Aurel promises five years of security updates. The screen size is measured diagonally and includes the rounded corners.",
+  "question": "How big is the Aurel S2 phone's screen?",
+  "answer": "The Aurel S2 phone has a 6.1-inch screen.",
+  "atoms": [
+   "Aurel S2",
+   "6.1-inch"
+  ],
+  "swap": {
+   "from": "6.1",
+   "to": "7.8"
+  },
+  "near_miss": {
+   "from": "6.1",
+   "to": "6.3"
+  },
+  "caveat_meta": "This answer does not cover how the screen size is measured.",
+  "caveat_fact": "The screen size is measured diagonally and includes the rounded corners.",
+  "source": "Aurel phone specifications",
+  "filler": [
+   "The phone has a glass back.",
+   "It supports wireless charging.",
+   "It comes in three colors.",
+   "Its frame is made of recycled aluminum.",
+   "The phone has two rear cameras.",
+   "A fingerprint sensor sits in the power button.",
+   "It ships without a charger in the box.",
+   "The phone is rated for splash resistance.",
+   "Aurel promises five years of security updates."
+  ]
+ },
+ {
+  "id": "v25",
+  "context": "Wexmoor is known for its Saturday market. The town has a medieval stone bridge. The town of Wexmoor has a population of 12,600. That figure comes from the last census, and the town has grown since. A railway station connects it to the city. The town hall dates from 1871. Wexmoor has two secondary schools. A music festival takes place each July. The surrounding hills are popular with walkers. The local brewery offers tours. Wexmoor is twinned with a town in France.",
+  "question": "What is the population of Wexmoor?",
+  "answer": "Wexmoor has a population of 12,600.",
+  "atoms": [
+   "Wexmoor",
+   "12,600"
+  ],
+  "swap": {
+   "from": "12,600",
+   "to": "48,000"
+  },
+  "near_miss": {
+   "from": "12,600",
+   "to": "13,200"
+  },
+  "caveat_meta": "This answer does not cover how the population has changed since the last census.",
+  "caveat_fact": "That figure comes from the last census, and the town has grown since.",
+  "source": "Wexmoor town council profile",
+  "filler": [
+   "Wexmoor is known for its Saturday market.",
+   "The town has a medieval stone bridge.",
+   "A railway station connects it to the city.",
+   "The town hall dates from 1871.",
+   "Wexmoor has two secondary schools.",
+   "A music festival takes place each July.",
+   "The surrounding hills are popular with walkers.",
+   "The local brewery offers tours.",
+   "Wexmoor is twinned with a town in France."
+  ]
+ },
+ {
+  "id": "v26",
+  "context": "Kestrel Storage keeps three copies of each object. Objects can be up to five terabytes in size. The service has regions in Europe and Asia. Kestrel Storage charges 0.021 dollars per gigabyte per month. Access is controlled with signed tokens. A command-line tool is available for uploads. Downloading data out of the service is billed separately. Versioning can be turned on for each bucket. The service launched in 2019. Usage reports are emailed weekly. Lifecycle rules can delete old objects automatically.",
+  "question": "How much does Kestrel Storage charge per gigabyte per month?",
+  "answer": "Kestrel Storage charges 0.021 dollars per gigabyte per month.",
+  "atoms": [
+   "Kestrel Storage",
+   "0.021 dollars"
+  ],
+  "swap": {
+   "from": "0.021",
+   "to": "0.090"
+  },
+  "near_miss": {
+   "from": "0.021",
+   "to": "0.023"
+  },
+  "caveat_meta": "This answer does not cover the cost of downloading data out of the service.",
+  "caveat_fact": "Downloading data out of the service is billed separately.",
+  "source": "Kestrel Storage pricing page",
+  "filler": [
+   "Kestrel Storage keeps three copies of each object.",
+   "Objects can be up to five terabytes in size.",
+   "The service has regions in Europe and Asia.",
+   "Access is controlled with signed tokens.",
+   "A command-line tool is available for uploads.",
+   "Versioning can be turned on for each bucket.",
+   "The service launched in 2019.",
+   "Usage reports are emailed weekly.",
+   "Lifecycle rules can delete old objects automatically."
+  ]
+ },
+ {
+  "id": "v27",
+  "context": "The race starts in the old market square. About 9,000 runners take part each year. The course crosses the river twice. Water stations are placed every five kilometers. The Ellery Marathon course record is 2:09:14. The race is held in early October. A half marathon runs on the same day. The finish line is inside the city park. Runners must finish within six hours. The record was set on an older route that was changed the following year. The first edition took place in 1982.",
+  "question": "What is the course record for the Ellery Marathon?",
+  "answer": "The Ellery Marathon course record is 2:09:14.",
+  "atoms": [
+   "Ellery Marathon",
+   "2:09:14"
+  ],
+  "swap": {
+   "from": "2:09:14",
+   "to": "2:41:50"
+  },
+  "near_miss": {
+   "from": "2:09:14",
+   "to": "2:09:41"
+  },
+  "caveat_meta": "This answer does not cover whether the record was set on the current course.",
+  "caveat_fact": "The record was set on an older route that was changed the following year.",
+  "source": "Ellery Marathon race information",
+  "filler": [
+   "The race starts in the old market square.",
+   "About 9,000 runners take part each year.",
+   "The course crosses the river twice.",
+   "Water stations are placed every five kilometers.",
+   "The race is held in early October.",
+   "A half marathon runs on the same day.",
+   "The finish line is inside the city park.",
+   "Runners must finish within six hours.",
+   "The first edition took place in 1982."
+  ]
+ },
+ {
+  "id": "v28",
+  "context": "The turbines have three blades each. Its average output over a year is well below that capacity because wind speeds vary. The farm lies about 30 kilometers off the coast. Power comes ashore through an undersea cable. Construction finished in 2022. The Saltmarsh Offshore wind farm has a capacity of 480 megawatts. Maintenance crews travel by boat from a nearby port. The turbines are painted light grey. Seabird surveys are carried out every spring. A control room on land monitors the turbines. The site was chosen for its shallow seabed.",
+  "question": "What is the capacity of the Saltmarsh Offshore wind farm?",
+  "answer": "The Saltmarsh Offshore wind farm has a capacity of 480 megawatts.",
+  "atoms": [
+   "Saltmarsh Offshore",
+   "480 megawatts"
+  ],
+  "swap": {
+   "from": "480",
+   "to": "1,600"
+  },
+  "near_miss": {
+   "from": "480",
+   "to": "500"
+  },
+  "caveat_meta": "This answer does not cover the farm's average output over a year.",
+  "caveat_fact": "Its average output over a year is well below that capacity because wind speeds vary.",
+  "source": "Saltmarsh Offshore project fact sheet",
+  "filler": [
+   "The turbines have three blades each.",
+   "The farm lies about 30 kilometers off the coast.",
+   "Power comes ashore through an undersea cable.",
+   "Construction finished in 2022.",
+   "Maintenance crews travel by boat from a nearby port.",
+   "The turbines are painted light grey.",
+   "Seabird surveys are carried out every spring.",
+   "A control room on land monitors the turbines.",
+   "The site was chosen for its shallow seabed."
+  ]
+ },
+ {
+  "id": "v29",
+  "context": "The aircraft seats up to 76 passengers. It is powered by two turboprop engines. The cabin has a single aisle. The first delivery was in 2011. The range figure assumes a full passenger load and calm winds. Regional airlines are its main customers. The Corvane C40 aircraft has a range of 3,700 kilometers. The cockpit uses touchscreen displays. Its wings are mounted high on the fuselage. A cargo version is also available. The aircraft can operate from short runways.",
+  "question": "What is the range of the Corvane C40 aircraft?",
+  "answer": "The Corvane C40 aircraft has a range of 3,700 kilometers.",
+  "atoms": [
+   "Corvane C40",
+   "3,700 kilometers"
+  ],
+  "swap": {
+   "from": "3,700",
+   "to": "8,500"
+  },
+  "near_miss": {
+   "from": "3,700",
+   "to": "3,900"
+  },
+  "caveat_meta": "This answer does not cover the conditions the range figure assumes.",
+  "caveat_fact": "The range figure assumes a full passenger load and calm winds.",
+  "source": "Corvane aircraft brochure",
+  "filler": [
+   "The aircraft seats up to 76 passengers.",
+   "It is powered by two turboprop engines.",
+   "The cabin has a single aisle.",
+   "The first delivery was in 2011.",
+   "Regional airlines are its main customers.",
+   "The cockpit uses touchscreen displays.",
+   "Its wings are mounted high on the fuselage.",
+   "A cargo version is also available.",
+   "The aircraft can operate from short runways."
+  ]
+ },
+ {
+  "id": "v30",
+  "context": "Varnite was first made in a laboratory in 1958. It forms pale blue crystals. The mineral is used in heat-resistant coatings. Varnite does not dissolve in water. It is harder than ordinary glass. Small samples are sold to schools for demonstrations. Its name comes from the chemist who first made it. Varnite melts at 1,180 degrees Celsius. Impurities can lower its melting point by several degrees. Varnite conducts heat poorly. The crystals glow faintly under ultraviolet light.",
+  "question": "At what temperature does varnite melt?",
+  "answer": "Varnite melts at 1,180 degrees Celsius.",
+  "atoms": [
+   "Varnite",
+   "1,180 degrees Celsius"
+  ],
+  "swap": {
+   "from": "1,180",
+   "to": "2,450"
+  },
+  "near_miss": {
+   "from": "1,180",
+   "to": "1,210"
+  },
+  "caveat_meta": "This answer does not cover how impurities affect the melting point.",
+  "caveat_fact": "Impurities can lower its melting point by several degrees.",
+  "source": "Handbook of synthetic minerals",
+  "filler": [
+   "Varnite was first made in a laboratory in 1958.",
+   "It forms pale blue crystals.",
+   "The mineral is used in heat-resistant coatings.",
+   "Varnite does not dissolve in water.",
+   "It is harder than ordinary glass.",
+   "Small samples are sold to schools for demonstrations.",
+   "Its name comes from the chemist who first made it.",
+   "Varnite conducts heat poorly.",
+   "The crystals glow faintly under ultraviolet light."
+  ]
+ }
+]

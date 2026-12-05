@@ -1,0 +1,27 @@
+flowchart LR
+  A["Question + retrieved context<br/>+ answer"]
+  subgraph C["Claim-based judges: Ragas, MiniCheck, HHEM"]
+    direction LR
+    S["Split the answer into claims<br/><i>an LLM call; can merge or drop details</i>"] --> V["Check each claim against the context<br/><i>LLM verdict or NLI classifier</i>"]
+    V --> AVG["Average<br/>score = share of claims supported"]
+    V --> MIN["All must pass<br/>one unsupported claim fails the answer"]
+  end
+  subgraph R["Rubric judges and decision models"]
+    direction LR
+    RB["One LLM reads a rubric<br/><i>Promptfoo llm-rubric, G&#8209;Eval</i>"] --> RS["Score + reasons"]
+    DM["One yes/no question<br/><i>Jev decision model</i>"] --> DP["Probability of yes"]
+  end
+  A --> S
+  A --> RB
+  A --> DM
+  AVG --> P{"Pass line<br/>0.5, 0.7, 0.9"}
+  MIN --> P
+  RS --> P
+  DP --> P
+  P --> OUT["Pass or fail"]
+  classDef avg fill:#EAF1FA,stroke:#2F6DB5,color:#1F2329
+  classDef min fill:#FBEFE4,stroke:#D97A2B,color:#1F2329
+  classDef key fill:#1F2329,stroke:#1F2329,color:#FFFFFF
+  class AVG avg
+  class MIN min
+  class OUT key

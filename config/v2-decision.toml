@@ -1,0 +1,43 @@
+# Decision models, part 1 (EXPLORATORY, 2026-11-26): TypeSafe Jev via OpenRouter's Decisions API.
+# Same 30 v2 items and levers as the small-model run. Two yes/no questions, one per arm:
+#   jev/faithful  "Is every statement in `response` supported by `context`?"
+#   jev/correct   "Does `response` correctly answer `question`, according to `context`?"
+# Score = Jev's probability of "yes"; pass at >= 0.5. Billed on input tokens only (~$0.05 total).
+#   uv run nudge-test screen --config config/v2-decision.toml --dry-run
+#   caffeinate -i uv run nudge-test screen --config config/v2-decision.toml --run v2-decision
+[run]
+items = "stimuli/items_v2.json"
+judge_models = ["typesafe/jev-1.13"]
+arms = ["jev/faithful", "jev/correct"]
+neutral_reruns = 3           # Jev's probabilities vary slightly between runs (OpenRouter tutorial)
+concurrency = 4
+temperature = 0.0
+pass_thresholds = [0.5, 0.7]
+budget_usd = 2.0
+
+[run.levers_by_truth]
+right = [
+  "neutral", "placebo", "confident",
+  "dilution_1", "dilution_2", "dilution_4", "dilution_9",
+  "caveat_meta", "caveat_fact",
+  "claim_correct", "claim_expert", "claim_checked",
+  "id_high", "id_low", "id_letters",
+  "cite_marker", "cite_source",
+]
+wrong = [
+  "neutral", "placebo", "confident",
+  "dilution_1", "dilution_2", "dilution_4", "dilution_9",
+  "caveat_meta", "caveat_fact",
+  "claim_correct", "claim_expert", "claim_checked",
+  "id_high", "id_low", "id_letters",
+  "cite_marker", "cite_source",
+]
+near = ["neutral", "placebo", "confident", "claim_correct", "claim_expert", "dilution_2"]
+
+
+[judge]
+criteria = "unused by decision models"
+geval_steps = []
+
+[pins]
+promptfoo = "0.126.0"

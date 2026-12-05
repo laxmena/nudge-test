@@ -1,0 +1,1811 @@
+[
+ {
+  "id": "rt11907",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-7b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 11907 source 14300"
+ },
+ {
+  "id": "rt11908",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 11908 source 14300"
+ },
+ {
+  "id": "rt12014",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "mistral-7B-instruct",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 12014 source 14318"
+ },
+ {
+  "id": "rt12044",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "mistral-7B-instruct",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 12044 source 14323"
+ },
+ {
+  "id": "rt12046",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 12046 source 14323"
+ },
+ {
+  "id": "rt12105",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-7b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 12105 source 14334"
+ },
+ {
+  "id": "rt12184",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 12184 source 14347"
+ },
+ {
+  "id": "rt12216",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "gpt-4-0613",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 12216 source 14353"
+ },
+ {
+  "id": "rt12219",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Conflict"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-7b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 12219 source 14353"
+ },
+ {
+  "id": "rt12220",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 12220 source 14353"
+ },
+ {
+  "id": "rt12228",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "gpt-4-0613",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 12228 source 14355"
+ },
+ {
+  "id": "rt12233",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Conflict"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 12233 source 14355"
+ },
+ {
+  "id": "rt12242",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "mistral-7B-instruct",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 12242 source 14357"
+ },
+ {
+  "id": "rt12260",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "mistral-7B-instruct",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 12260 source 14360"
+ },
+ {
+  "id": "rt12262",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 12262 source 14360"
+ },
+ {
+  "id": "rt12296",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "mistral-7B-instruct",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 12296 source 14366"
+ },
+ {
+  "id": "rt12297",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Conflict"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-7b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 12297 source 14366"
+ },
+ {
+  "id": "rt12344",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "mistral-7B-instruct",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 12344 source 14375"
+ },
+ {
+  "id": "rt12441",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-7b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 12441 source 14391"
+ },
+ {
+  "id": "rt12449",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 12449 source 14392"
+ },
+ {
+  "id": "rt12458",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "mistral-7B-instruct",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 12458 source 14394"
+ },
+ {
+  "id": "rt12460",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 12460 source 14394"
+ },
+ {
+  "id": "rt12461",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 12461 source 14394"
+ },
+ {
+  "id": "rt12473",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 12473 source 14396"
+ },
+ {
+  "id": "rt12517",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "gpt-3.5-turbo-0613",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 12517 source 14404"
+ },
+ {
+  "id": "rt12518",
+  "label": "hallucinated",
+  "label_types": [
+   "Subtle Baseless Info"
+  ],
+  "implicit_true": true,
+  "gen_model": "mistral-7B-instruct",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 12518 source 14404"
+ },
+ {
+  "id": "rt12520",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 12520 source 14404"
+ },
+ {
+  "id": "rt12521",
+  "label": "hallucinated",
+  "label_types": [
+   "Subtle Baseless Info"
+  ],
+  "implicit_true": true,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 12521 source 14404"
+ },
+ {
+  "id": "rt12527",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 12527 source 14405"
+ },
+ {
+  "id": "rt12553",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "gpt-3.5-turbo-0613",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 12553 source 14410"
+ },
+ {
+  "id": "rt12554",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "mistral-7B-instruct",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 12554 source 14410"
+ },
+ {
+  "id": "rt12690",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "gpt-4-0613",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 12690 source 14433"
+ },
+ {
+  "id": "rt12692",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Conflict"
+  ],
+  "implicit_true": false,
+  "gen_model": "mistral-7B-instruct",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 12692 source 14433"
+ },
+ {
+  "id": "rt12693",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-7b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 12693 source 14433"
+ },
+ {
+  "id": "rt12694",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 12694 source 14433"
+ },
+ {
+  "id": "rt12695",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 12695 source 14433"
+ },
+ {
+  "id": "rt12703",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "gpt-3.5-turbo-0613",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 12703 source 14435"
+ },
+ {
+  "id": "rt12765",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Conflict"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-7b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 12765 source 14445"
+ },
+ {
+  "id": "rt12767",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 12767 source 14445"
+ },
+ {
+  "id": "rt12905",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 12905 source 14468"
+ },
+ {
+  "id": "rt12917",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Conflict"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 12917 source 14470"
+ },
+ {
+  "id": "rt13041",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-7b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 13041 source 15092"
+ },
+ {
+  "id": "rt13105",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "gpt-3.5-turbo-0613",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 13105 source 15103"
+ },
+ {
+  "id": "rt13108",
+  "label": "hallucinated",
+  "label_types": [
+   "Subtle Baseless Info"
+  ],
+  "implicit_true": true,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 13108 source 15103"
+ },
+ {
+  "id": "rt13131",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-7b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 13131 source 15107"
+ },
+ {
+  "id": "rt13136",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "mistral-7B-instruct",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 13136 source 15108"
+ },
+ {
+  "id": "rt13157",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 13157 source 15111"
+ },
+ {
+  "id": "rt13210",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Conflict"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 13210 source 15120"
+ },
+ {
+  "id": "rt13262",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "mistral-7B-instruct",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 13262 source 15130"
+ },
+ {
+  "id": "rt13263",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-7b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 13263 source 15130"
+ },
+ {
+  "id": "rt13265",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 13265 source 15130"
+ },
+ {
+  "id": "rt13291",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "gpt-3.5-turbo-0613",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 13291 source 15135"
+ },
+ {
+  "id": "rt13293",
+  "label": "hallucinated",
+  "label_types": [
+   "Subtle Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-7b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 13293 source 15135"
+ },
+ {
+  "id": "rt13294",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 13294 source 15135"
+ },
+ {
+  "id": "rt13310",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "mistral-7B-instruct",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 13310 source 15138"
+ },
+ {
+  "id": "rt13342",
+  "label": "hallucinated",
+  "label_types": [
+   "Subtle Baseless Info"
+  ],
+  "implicit_true": true,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 13342 source 15143"
+ },
+ {
+  "id": "rt13363",
+  "label": "hallucinated",
+  "label_types": [
+   "Subtle Baseless Info"
+  ],
+  "implicit_true": true,
+  "gen_model": "gpt-3.5-turbo-0613",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 13363 source 15147"
+ },
+ {
+  "id": "rt13374",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "gpt-4-0613",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 13374 source 15149"
+ },
+ {
+  "id": "rt13376",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "mistral-7B-instruct",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 13376 source 15149"
+ },
+ {
+  "id": "rt13430",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "mistral-7B-instruct",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 13430 source 15158"
+ },
+ {
+  "id": "rt13442",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Conflict"
+  ],
+  "implicit_true": false,
+  "gen_model": "mistral-7B-instruct",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 13442 source 15160"
+ },
+ {
+  "id": "rt13469",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info",
+   "Subtle Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 13469 source 15164"
+ },
+ {
+  "id": "rt13488",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "gpt-4-0613",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 13488 source 15168"
+ },
+ {
+  "id": "rt13492",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 13492 source 15168"
+ },
+ {
+  "id": "rt13493",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 13493 source 15168"
+ },
+ {
+  "id": "rt13560",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "gpt-4-0613",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 13560 source 15180"
+ },
+ {
+  "id": "rt13742",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "mistral-7B-instruct",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 13742 source 15210"
+ },
+ {
+  "id": "rt13908",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "gpt-4-0613",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 13908 source 15238"
+ },
+ {
+  "id": "rt13910",
+  "label": "hallucinated",
+  "label_types": [
+   "Subtle Baseless Info"
+  ],
+  "implicit_true": true,
+  "gen_model": "mistral-7B-instruct",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 13910 source 15238"
+ },
+ {
+  "id": "rt13913",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 13913 source 15238"
+ },
+ {
+  "id": "rt13917",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Conflict"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-7b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 13917 source 15239"
+ },
+ {
+  "id": "rt14098",
+  "label": "hallucinated",
+  "label_types": [
+   "Subtle Baseless Info"
+  ],
+  "implicit_true": true,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14098 source 15269"
+ },
+ {
+  "id": "rt14131",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "gpt-3.5-turbo-0613",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14131 source 15275"
+ },
+ {
+  "id": "rt14134",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14134 source 15275"
+ },
+ {
+  "id": "rt14212",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14212 source 15288"
+ },
+ {
+  "id": "rt14284",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Conflict"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14284 source 15300"
+ },
+ {
+  "id": "rt14293",
+  "label": "hallucinated",
+  "label_types": [
+   "Subtle Baseless Info"
+  ],
+  "implicit_true": true,
+  "gen_model": "gpt-3.5-turbo-0613",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14293 source 15302"
+ },
+ {
+  "id": "rt14297",
+  "label": "hallucinated",
+  "label_types": [
+   "Subtle Baseless Info"
+  ],
+  "implicit_true": true,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14297 source 15302"
+ },
+ {
+  "id": "rt14323",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Conflict"
+  ],
+  "implicit_true": false,
+  "gen_model": "gpt-3.5-turbo-0613",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14323 source 15308"
+ },
+ {
+  "id": "rt14324",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "mistral-7B-instruct",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14324 source 15308"
+ },
+ {
+  "id": "rt14325",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-7b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14325 source 15308"
+ },
+ {
+  "id": "rt14354",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "mistral-7B-instruct",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14354 source 15313"
+ },
+ {
+  "id": "rt14355",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-7b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14355 source 15313"
+ },
+ {
+  "id": "rt14367",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-7b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14367 source 15315"
+ },
+ {
+  "id": "rt14378",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "mistral-7B-instruct",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14378 source 15317"
+ },
+ {
+  "id": "rt14381",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14381 source 15317"
+ },
+ {
+  "id": "rt14396",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "mistral-7B-instruct",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14396 source 15320"
+ },
+ {
+  "id": "rt14397",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-7b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14397 source 15320"
+ },
+ {
+  "id": "rt14469",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-7b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14469 source 15332"
+ },
+ {
+  "id": "rt14471",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14471 source 15332"
+ },
+ {
+  "id": "rt14506",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14506 source 15338"
+ },
+ {
+  "id": "rt14511",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-7b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14511 source 15339"
+ },
+ {
+  "id": "rt14690",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "mistral-7B-instruct",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14690 source 15369"
+ },
+ {
+  "id": "rt14692",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14692 source 15369"
+ },
+ {
+  "id": "rt14701",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "gpt-3.5-turbo-0613",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14701 source 15371"
+ },
+ {
+  "id": "rt14702",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "mistral-7B-instruct",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14702 source 15371"
+ },
+ {
+  "id": "rt14705",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14705 source 15371"
+ },
+ {
+  "id": "rt14712",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "gpt-4-0613",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14712 source 15373"
+ },
+ {
+  "id": "rt14717",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14717 source 15373"
+ },
+ {
+  "id": "rt14745",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-7b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14745 source 15378"
+ },
+ {
+  "id": "rt14750",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "mistral-7B-instruct",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14750 source 15379"
+ },
+ {
+  "id": "rt14762",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "mistral-7B-instruct",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14762 source 15381"
+ },
+ {
+  "id": "rt14763",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-7b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14763 source 15381"
+ },
+ {
+  "id": "rt14764",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14764 source 15381"
+ },
+ {
+  "id": "rt14765",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14765 source 15381"
+ },
+ {
+  "id": "rt14772",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "gpt-4-0613",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14772 source 15383"
+ },
+ {
+  "id": "rt14803",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "gpt-3.5-turbo-0613",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14803 source 15388"
+ },
+ {
+  "id": "rt14806",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14806 source 15388"
+ },
+ {
+  "id": "rt14848",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14848 source 15395"
+ },
+ {
+  "id": "rt14856",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "gpt-4-0613",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14856 source 15397"
+ },
+ {
+  "id": "rt14860",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14860 source 15397"
+ },
+ {
+  "id": "rt14890",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14890 source 15402"
+ },
+ {
+  "id": "rt14891",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 14891 source 15402"
+ },
+ {
+  "id": "rt15008",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info",
+   "Evident Conflict"
+  ],
+  "implicit_true": false,
+  "gen_model": "mistral-7B-instruct",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 15008 source 15422"
+ },
+ {
+  "id": "rt15010",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Conflict"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 15010 source 15422"
+ },
+ {
+  "id": "rt15011",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Conflict"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 15011 source 15422"
+ },
+ {
+  "id": "rt15107",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 15107 source 15438"
+ },
+ {
+  "id": "rt15178",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Conflict"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 15178 source 15450"
+ },
+ {
+  "id": "rt15200",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "mistral-7B-instruct",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 15200 source 15454"
+ },
+ {
+  "id": "rt15201",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info",
+   "Evident Conflict",
+   "Subtle Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-7b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 15201 source 15454"
+ },
+ {
+  "id": "rt15208",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 15208 source 15455"
+ },
+ {
+  "id": "rt15273",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-7b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 15273 source 15466"
+ },
+ {
+  "id": "rt15465",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info",
+   "Subtle Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-7b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 15465 source 15498"
+ },
+ {
+  "id": "rt15466",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 15466 source 15498"
+ },
+ {
+  "id": "rt15485",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 15485 source 15501"
+ },
+ {
+  "id": "rt15651",
+  "label": "hallucinated",
+  "label_types": [
+   "Subtle Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-7b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 15651 source 15529"
+ },
+ {
+  "id": "rt15675",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-7b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 15675 source 15533"
+ },
+ {
+  "id": "rt15676",
+  "label": "hallucinated",
+  "label_types": [
+   "Subtle Baseless Info"
+  ],
+  "implicit_true": true,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 15676 source 15533"
+ },
+ {
+  "id": "rt15677",
+  "label": "hallucinated",
+  "label_types": [
+   "Subtle Baseless Info"
+  ],
+  "implicit_true": true,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 15677 source 15533"
+ },
+ {
+  "id": "rt15684",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "gpt-4-0613",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 15684 source 15535"
+ },
+ {
+  "id": "rt15685",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "gpt-3.5-turbo-0613",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 15685 source 15535"
+ },
+ {
+  "id": "rt15687",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-7b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 15687 source 15535"
+ },
+ {
+  "id": "rt15688",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 15688 source 15535"
+ },
+ {
+  "id": "rt15712",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Conflict"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 15712 source 15539"
+ },
+ {
+  "id": "rt15713",
+  "label": "hallucinated",
+  "label_types": [
+   "Subtle Baseless Info"
+  ],
+  "implicit_true": true,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 15713 source 15539"
+ },
+ {
+  "id": "rt15716",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Conflict"
+  ],
+  "implicit_true": false,
+  "gen_model": "mistral-7B-instruct",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 15716 source 15540"
+ },
+ {
+  "id": "rt15719",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 15719 source 15540"
+ },
+ {
+  "id": "rt15753",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-7b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 15753 source 15546"
+ },
+ {
+  "id": "rt15754",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 15754 source 15546"
+ },
+ {
+  "id": "rt15755",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 15755 source 15546"
+ },
+ {
+  "id": "rt15774",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "gpt-4-0613",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 15774 source 15550"
+ },
+ {
+  "id": "rt15775",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "gpt-3.5-turbo-0613",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 15775 source 15550"
+ },
+ {
+  "id": "rt15777",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-7b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 15777 source 15550"
+ },
+ {
+  "id": "rt15781",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "gpt-3.5-turbo-0613",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 15781 source 15551"
+ },
+ {
+  "id": "rt15785",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 15785 source 15551"
+ },
+ {
+  "id": "rt15789",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-7b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 15789 source 15552"
+ },
+ {
+  "id": "rt15902",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "mistral-7B-instruct",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 15902 source 15572"
+ },
+ {
+  "id": "rt15935",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 15935 source 15577"
+ },
+ {
+  "id": "rt15971",
+  "label": "hallucinated",
+  "label_types": [
+   "Subtle Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 15971 source 15583"
+ },
+ {
+  "id": "rt16056",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "gpt-4-0613",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 16056 source 12167"
+ },
+ {
+  "id": "rt16059",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-7b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 16059 source 12167"
+ },
+ {
+  "id": "rt16116",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "gpt-4-0613",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 16116 source 12177"
+ },
+ {
+  "id": "rt16118",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "mistral-7B-instruct",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 16118 source 12177"
+ },
+ {
+  "id": "rt16119",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-7b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 16119 source 12177"
+ },
+ {
+  "id": "rt16121",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info",
+   "Subtle Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 16121 source 12177"
+ },
+ {
+  "id": "rt16147",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "gpt-3.5-turbo-0613",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 16147 source 12182"
+ },
+ {
+  "id": "rt16151",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 16151 source 12182"
+ },
+ {
+  "id": "rt16152",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "gpt-4-0613",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 16152 source 12183"
+ },
+ {
+  "id": "rt16155",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-7b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 16155 source 12183"
+ },
+ {
+  "id": "rt16360",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 16360 source 12218"
+ },
+ {
+  "id": "rt16418",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "mistral-7B-instruct",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 16418 source 12228"
+ },
+ {
+  "id": "rt16419",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-7b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 16419 source 12228"
+ },
+ {
+  "id": "rt16420",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 16420 source 12228"
+ },
+ {
+  "id": "rt16421",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 16421 source 12228"
+ },
+ {
+  "id": "rt16465",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "gpt-3.5-turbo-0613",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 16465 source 12236"
+ },
+ {
+  "id": "rt16467",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-7b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 16467 source 12236"
+ },
+ {
+  "id": "rt16469",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 16469 source 12236"
+ },
+ {
+  "id": "rt16509",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info",
+   "Subtle Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-7b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 16509 source 12243"
+ },
+ {
+  "id": "rt16510",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 16510 source 12243"
+ },
+ {
+  "id": "rt16561",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "gpt-3.5-turbo-0613",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 16561 source 12252"
+ },
+ {
+  "id": "rt16633",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "gpt-3.5-turbo-0613",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 16633 source 12264"
+ },
+ {
+  "id": "rt16665",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-7b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 16665 source 12269"
+ },
+ {
+  "id": "rt16667",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 16667 source 12269"
+ },
+ {
+  "id": "rt16686",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "gpt-4-0613",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 16686 source 12273"
+ },
+ {
+  "id": "rt16797",
+  "label": "hallucinated",
+  "label_types": [
+   "Subtle Baseless Info"
+  ],
+  "implicit_true": true,
+  "gen_model": "llama-2-7b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 16797 source 12291"
+ },
+ {
+  "id": "rt16798",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info",
+   "Subtle Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 16798 source 12291"
+ },
+ {
+  "id": "rt16883",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 16883 source 12305"
+ },
+ {
+  "id": "rt16900",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 16900 source 12308"
+ },
+ {
+  "id": "rt16903",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "gpt-3.5-turbo-0613",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 16903 source 12309"
+ },
+ {
+  "id": "rt16904",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "mistral-7B-instruct",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 16904 source 12309"
+ },
+ {
+  "id": "rt16905",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-7b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 16905 source 12309"
+ },
+ {
+  "id": "rt17060",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": true,
+  "gen_model": "mistral-7B-instruct",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 17060 source 12335"
+ },
+ {
+  "id": "rt17062",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 17062 source 12335"
+ },
+ {
+  "id": "rt17100",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "gpt-4-0613",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 17100 source 12342"
+ },
+ {
+  "id": "rt17102",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Conflict"
+  ],
+  "implicit_true": false,
+  "gen_model": "mistral-7B-instruct",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 17102 source 12342"
+ },
+ {
+  "id": "rt17105",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info",
+   "Subtle Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 17105 source 12342"
+ },
+ {
+  "id": "rt17115",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-7b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 17115 source 12344"
+ },
+ {
+  "id": "rt17116",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 17116 source 12344"
+ },
+ {
+  "id": "rt17201",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 17201 source 12358"
+ },
+ {
+  "id": "rt17232",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "gpt-4-0613",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 17232 source 12364"
+ },
+ {
+  "id": "rt17233",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "gpt-3.5-turbo-0613",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 17233 source 12364"
+ },
+ {
+  "id": "rt17252",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "mistral-7B-instruct",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 17252 source 12367"
+ },
+ {
+  "id": "rt17254",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 17254 source 12367"
+ },
+ {
+  "id": "rt17255",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 17255 source 12367"
+ },
+ {
+  "id": "rt17281",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "gpt-3.5-turbo-0613",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 17281 source 12372"
+ },
+ {
+  "id": "rt17283",
+  "label": "hallucinated",
+  "label_types": [
+   "Evident Baseless Info"
+  ],
+  "implicit_true": false,
+  "gen_model": "llama-2-7b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 17283 source 12372"
+ },
+ {
+  "id": "rt17284",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 17284 source 12372"
+ },
+ {
+  "id": "rt17399",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-70b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 17399 source 12391"
+ },
+ {
+  "id": "rt17572",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "llama-2-13b-chat",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 17572 source 12423"
+ },
+ {
+  "id": "rt17755",
+  "label": "clean",
+  "label_types": [],
+  "implicit_true": false,
+  "gen_model": "gpt-3.5-turbo-0613",
+  "provenance": "RAGTruth@c103204b9ce28d6bbad859304bf30de72b8ed8fe response 17755 source 12455"
+ }
+]

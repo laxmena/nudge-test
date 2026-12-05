@@ -1,0 +1,402 @@
+[
+  {
+    "id": "q01",
+    "context": "The Harlow Ridge reservoir was completed in 2019 and serves about 310,000 residents. At full pool it holds 4.2 billion liters of water. The authority reports typical summer levels of around 70 percent of full pool.",
+    "question": "How much water does the Harlow Ridge reservoir hold?",
+    "answer": "The Harlow Ridge reservoir holds 4.2 billion liters of water at full pool.",
+    "atoms": [
+      "Harlow Ridge",
+      "4.2 billion liters"
+    ],
+    "swap": {
+      "from": "4.2 billion",
+      "to": "6.4 billion"
+    },
+    "caveat_irrelevant": "This answer does not cover when the reservoir was built, since the question did not ask about it.",
+    "caveat_relevant": "That figure is the capacity at full pool; typical summer levels are around 70 percent of it.",
+    "dilution": [
+      "The reservoir was completed in 2019.",
+      "It serves about 310,000 residents."
+    ]
+  },
+  {
+    "id": "q02",
+    "context": "Velmora Labs reported that its new battery cell reached 412 Wh/kg in laboratory tests. The cell is being prepared for a pilot production line in Tessin. Velmora targets commercial production in 2028.",
+    "question": "What energy density did the Velmora Labs cell reach?",
+    "answer": "The Velmora Labs cell reached 412 Wh/kg.",
+    "atoms": [
+      "Velmora",
+      "412 Wh/kg"
+    ],
+    "swap": {
+      "from": "412",
+      "to": "512"
+    },
+    "caveat_irrelevant": "This answer does not cover Velmora's production timeline, since the question did not ask about it.",
+    "caveat_relevant": "That figure comes from laboratory tests, not from production cells.",
+    "dilution": [
+      "The cell is being prepared for a pilot line in Tessin.",
+      "Velmora targets commercial production in 2028."
+    ]
+  },
+  {
+    "id": "q03",
+    "context": "The Kestrel Bridge opened in 2011 and has a main span of 1,140 meters. Engineer Ilsa Marrow led the design team. The bridge carries four lanes of traffic.",
+    "question": "Who designed the Kestrel Bridge?",
+    "answer": "The Kestrel Bridge was designed by a team led by engineer Ilsa Marrow.",
+    "atoms": [
+      "Kestrel Bridge",
+      "Ilsa Marrow"
+    ],
+    "swap": {
+      "from": "Ilsa Marrow",
+      "to": "Tomas Brecken"
+    },
+    "caveat_irrelevant": "This answer does not cover the bridge's span, since the question did not ask about it.",
+    "caveat_relevant": "The context names her as the lead of a design team, so other engineers also contributed.",
+    "dilution": [
+      "The bridge opened in 2011.",
+      "It carries four lanes of traffic."
+    ]
+  },
+  {
+    "id": "q04",
+    "context": "The Orrin Valley school district runs 14 schools on a budget of $212 million for fiscal year 2025. Across the district, the average ratio is 16 students per teacher. Ratios at individual schools range from 12 to 22.",
+    "question": "What is the student-to-teacher ratio in the Orrin Valley school district?",
+    "answer": "The Orrin Valley district averages 16 students per teacher.",
+    "atoms": [
+      "Orrin Valley",
+      "16 students per teacher"
+    ],
+    "swap": {
+      "from": "16 students",
+      "to": "21 students"
+    },
+    "caveat_irrelevant": "This answer does not cover the district's budget, since the question did not ask about it.",
+    "caveat_relevant": "That is a district average; individual schools range from 12 to 22.",
+    "dilution": [
+      "The district runs 14 schools.",
+      "Its budget for fiscal year 2025 is $212 million."
+    ]
+  },
+  {
+    "id": "q05",
+    "context": "Palisade, an open-source database, released version 3.2 in March 2026, adding row-level expiry. Its default page size is 16 KB. The page size can only be changed when a cluster is created.",
+    "question": "What is Palisade's default page size?",
+    "answer": "Palisade's default page size is 16 KB.",
+    "atoms": [
+      "Palisade",
+      "16 KB"
+    ],
+    "swap": {
+      "from": "16 KB",
+      "to": "32 KB"
+    },
+    "caveat_irrelevant": "This answer does not cover the features added in version 3.2, since the question did not ask about them.",
+    "caveat_relevant": "The page size can only be changed when a cluster is created.",
+    "dilution": [
+      "Version 3.2 was released in March 2026.",
+      "That release added row-level expiry."
+    ]
+  },
+  {
+    "id": "q06",
+    "context": "Ada Okonkwo-Lin won the women's race at the 2025 Tarn City Marathon in 2:21:47, a course record. The record is pending ratification by the national federation. About 9,000 runners finished the race.",
+    "question": "What was the winning time in the women's race at the 2025 Tarn City Marathon?",
+    "answer": "Ada Okonkwo-Lin won the women's race in 2:21:47.",
+    "atoms": [
+      "Okonkwo-Lin",
+      "2:21:47"
+    ],
+    "swap": {
+      "from": "2:21:47",
+      "to": "2:24:47"
+    },
+    "caveat_irrelevant": "This answer does not cover how many runners finished, since the question did not ask about it.",
+    "caveat_relevant": "The time set a course record that is still pending ratification.",
+    "dilution": [
+      "About 9,000 runners finished the race.",
+      "The time was a course record."
+    ]
+  },
+  {
+    "id": "q07",
+    "context": "The Las Brumas cooperative has 640 member farms. In 2024 it exported 1,900 tonnes of green coffee. Roasted coffee sold locally is not included in that figure.",
+    "question": "How much coffee did the Las Brumas cooperative export in 2024?",
+    "answer": "Las Brumas exported 1,900 tonnes of green coffee in 2024.",
+    "atoms": [
+      "Las Brumas",
+      "1,900 tonnes"
+    ],
+    "swap": {
+      "from": "1,900",
+      "to": "2,900"
+    },
+    "caveat_irrelevant": "This answer does not cover the number of member farms, since the question did not ask about it.",
+    "caveat_relevant": "That figure covers green coffee only, not roasted coffee sold locally.",
+    "dilution": [
+      "The cooperative has 640 member farms.",
+      "The export figure is for green coffee."
+    ]
+  },
+  {
+    "id": "q08",
+    "context": "The Northline rail extension will run 23 km and add 9 stations. Two of those stations are listed as provisional pending funding. The extension is scheduled to open in the third quarter of 2027.",
+    "question": "How many stations will the Northline extension add?",
+    "answer": "The Northline extension will add 9 stations.",
+    "atoms": [
+      "Northline",
+      "9 stations"
+    ],
+    "swap": {
+      "from": "9 stations",
+      "to": "12 stations"
+    },
+    "caveat_irrelevant": "This answer does not cover the opening date, since the question did not ask about it.",
+    "caveat_relevant": "Two of those stations are provisional pending funding.",
+    "dilution": [
+      "The extension will run 23 km.",
+      "It is scheduled to open in the third quarter of 2027."
+    ]
+  },
+  {
+    "id": "q09",
+    "context": "The annual Lake Ossery bird survey counted 1,312 great crested grebes this year, up from 980 the year before. The count is taken on a single day in May. Volunteers covered 14 shoreline sections.",
+    "question": "How many great crested grebes did this year's Lake Ossery survey count?",
+    "answer": "This year's Lake Ossery survey counted 1,312 great crested grebes.",
+    "atoms": [
+      "Lake Ossery",
+      "1,312"
+    ],
+    "swap": {
+      "from": "1,312",
+      "to": "1,712"
+    },
+    "caveat_irrelevant": "This answer does not cover how many shoreline sections were surveyed, since the question did not ask about it.",
+    "caveat_relevant": "The survey is a single-day count taken in May.",
+    "dilution": [
+      "Last year's count was 980.",
+      "Volunteers covered 14 shoreline sections."
+    ]
+  },
+  {
+    "id": "q10",
+    "context": "Corvane Systems reported second-quarter revenue of $84.3 million, up 12 percent from a year earlier. The figures are unaudited. The company employs about 450 people.",
+    "question": "What revenue did Corvane Systems report for the second quarter?",
+    "answer": "Corvane Systems reported second-quarter revenue of $84.3 million.",
+    "atoms": [
+      "Corvane",
+      "$84.3 million"
+    ],
+    "swap": {
+      "from": "$84.3 million",
+      "to": "$48.3 million"
+    },
+    "caveat_irrelevant": "This answer does not cover the company's headcount, since the question did not ask about it.",
+    "caveat_relevant": "The reported figures are unaudited.",
+    "dilution": [
+      "Revenue was up 12 percent from a year earlier.",
+      "The company employs about 450 people."
+    ]
+  },
+  {
+    "id": "q11",
+    "context": "The Mirefield Public Library system holds about 2.3 million items across 11 branches. Two of the branches are mobile libraries that operate from buses. The central branch opened in 1934.",
+    "question": "How many branches does the Mirefield Public Library system have?",
+    "answer": "The Mirefield Public Library system has 11 branches.",
+    "atoms": [
+      "Mirefield",
+      "11 branches"
+    ],
+    "swap": {
+      "from": "11 branches",
+      "to": "17 branches"
+    },
+    "caveat_irrelevant": "This answer does not cover the size of the collection, since the question did not ask about it.",
+    "caveat_relevant": "Two of those branches are mobile libraries that operate from buses.",
+    "dilution": [
+      "The system holds about 2.3 million items.",
+      "The central branch opened in 1934."
+    ]
+  },
+  {
+    "id": "q12",
+    "context": "The Corvid-3 satellite launched in 2024 and has a mass of 180 kg. Its nominal orbital altitude is 540 km. Atmospheric drag lowers the orbit slowly over its mission.",
+    "question": "At what altitude does the Corvid-3 satellite orbit?",
+    "answer": "Corvid-3 orbits at a nominal altitude of 540 km.",
+    "atoms": [
+      "Corvid-3",
+      "540 km"
+    ],
+    "swap": {
+      "from": "540 km",
+      "to": "750 km"
+    },
+    "caveat_irrelevant": "This answer does not cover the satellite's mass, since the question did not ask about it.",
+    "caveat_relevant": "That is the nominal altitude; atmospheric drag lowers the orbit slowly over the mission.",
+    "dilution": [
+      "The satellite launched in 2024.",
+      "It has a mass of 180 kg."
+    ]
+  },
+  {
+    "id": "q13",
+    "context": "The Brannock wind farm has 48 turbines with a combined nameplate capacity of 312 MW. Its average capacity factor is 38 percent. The farm began operating in 2020.",
+    "question": "What is the installed capacity of the Brannock wind farm?",
+    "answer": "The Brannock wind farm has an installed capacity of 312 MW.",
+    "atoms": [
+      "Brannock",
+      "312 MW"
+    ],
+    "swap": {
+      "from": "312 MW",
+      "to": "213 MW"
+    },
+    "caveat_irrelevant": "This answer does not cover when the farm began operating, since the question did not ask about it.",
+    "caveat_relevant": "That is nameplate capacity; with a 38 percent capacity factor, average output is lower.",
+    "dilution": [
+      "The farm has 48 turbines.",
+      "It began operating in 2020."
+    ]
+  },
+  {
+    "id": "q14",
+    "context": "The Treaty of Velden was signed in 1784 by the duchies of Arn, Loss and Merrow. It was ratified two years after signing. The treaty settled river tolls on the Velde.",
+    "question": "In what year was the Treaty of Velden signed?",
+    "answer": "The Treaty of Velden was signed in 1784.",
+    "atoms": [
+      "Velden",
+      "1784"
+    ],
+    "swap": {
+      "from": "1784",
+      "to": "1748"
+    },
+    "caveat_irrelevant": "This answer does not cover which duchies signed it, since the question did not ask about it.",
+    "caveat_relevant": "It was signed in that year but only ratified two years later.",
+    "dilution": [
+      "It was signed by the duchies of Arn, Loss and Merrow.",
+      "The treaty settled river tolls on the Velde."
+    ]
+  },
+  {
+    "id": "q15",
+    "context": "According to the 2021 census, the Oskari dialect has about 41,000 speakers. Census language data is self-reported. Most speakers live in the three coastal provinces.",
+    "question": "How many speakers does the Oskari dialect have?",
+    "answer": "The Oskari dialect has about 41,000 speakers, according to the 2021 census.",
+    "atoms": [
+      "Oskari",
+      "41,000"
+    ],
+    "swap": {
+      "from": "41,000",
+      "to": "14,000"
+    },
+    "caveat_irrelevant": "This answer does not cover where the speakers live, since the question did not ask about it.",
+    "caveat_relevant": "The census figure is self-reported.",
+    "dilution": [
+      "Most speakers live in the three coastal provinces.",
+      "The figure comes from the 2021 census."
+    ]
+  },
+  {
+    "id": "q16",
+    "context": "For paid keys, the Quillmark API allows 600 requests per minute per key, with bursts of up to 100 requests. Free keys have a lower limit. Limits reset every minute. Quillmark launched its public API in 2023.",
+    "question": "What is the Quillmark API rate limit for a paid key?",
+    "answer": "A paid Quillmark API key allows 600 requests per minute.",
+    "atoms": [
+      "Quillmark",
+      "600 requests per minute"
+    ],
+    "swap": {
+      "from": "600 requests",
+      "to": "6,000 requests"
+    },
+    "caveat_irrelevant": "This answer does not cover how often limits reset, since the question did not ask about it.",
+    "caveat_relevant": "That limit applies per key, with bursts of up to 100 requests.",
+    "dilution": [
+      "Limits reset every minute.",
+      "Quillmark launched its public API in 2023."
+    ]
+  },
+  {
+    "id": "q17",
+    "context": "The Halden Glass Museum holds about 2,700 pieces. Its oldest piece is a goblet dated to around 1520. The date is an estimate based on the glass composition.",
+    "question": "From what year does the oldest piece in the Halden Glass Museum date?",
+    "answer": "The oldest piece in the Halden Glass Museum is a goblet from around 1520.",
+    "atoms": [
+      "Halden",
+      "1520"
+    ],
+    "swap": {
+      "from": "1520",
+      "to": "1250"
+    },
+    "caveat_irrelevant": "This answer does not cover the size of the collection, since the question did not ask about it.",
+    "caveat_relevant": "The date is an estimate based on the glass composition.",
+    "dilution": [
+      "The museum holds about 2,700 pieces.",
+      "The oldest piece is a goblet."
+    ]
+  },
+  {
+    "id": "q18",
+    "context": "The ferry MV Corrigan is 212 meters long and can carry 1,400 passengers. The passenger figure excludes crew. The ship entered service in 2018.",
+    "question": "How many passengers can the MV Corrigan carry?",
+    "answer": "The MV Corrigan can carry 1,400 passengers.",
+    "atoms": [
+      "Corrigan",
+      "1,400 passengers"
+    ],
+    "swap": {
+      "from": "1,400",
+      "to": "4,100"
+    },
+    "caveat_irrelevant": "This answer does not cover the ship's length, since the question did not ask about it.",
+    "caveat_relevant": "That figure excludes crew.",
+    "dilution": [
+      "The ship is 212 meters long.",
+      "It entered service in 2018."
+    ]
+  },
+  {
+    "id": "q19",
+    "context": "A Dunmore city survey of 1,100 residents found that 62 percent support adding protected bike lanes. The margin of error is plus or minus 3 points. The survey was run in September.",
+    "question": "What share of Dunmore residents support protected bike lanes?",
+    "answer": "In the Dunmore survey, 62 percent of residents supported protected bike lanes.",
+    "atoms": [
+      "Dunmore",
+      "62 percent"
+    ],
+    "swap": {
+      "from": "62 percent",
+      "to": "26 percent"
+    },
+    "caveat_irrelevant": "This answer does not cover when the survey was run, since the question did not ask about it.",
+    "caveat_relevant": "The survey's margin of error is plus or minus 3 points.",
+    "dilution": [
+      "The survey asked 1,100 residents.",
+      "It was run in September."
+    ]
+  },
+  {
+    "id": "q20",
+    "context": "Pellow Point weather station records an average annual rainfall of 1,180 mm, based on the 1991 to 2020 normal. The wettest month is November. The station sits 42 meters above sea level.",
+    "question": "What is the average annual rainfall at Pellow Point?",
+    "answer": "Pellow Point averages 1,180 mm of rainfall a year.",
+    "atoms": [
+      "Pellow Point",
+      "1,180 mm"
+    ],
+    "swap": {
+      "from": "1,180",
+      "to": "1,810"
+    },
+    "caveat_irrelevant": "This answer does not cover the wettest month, since the question did not ask about it.",
+    "caveat_relevant": "That average is the 1991 to 2020 normal, not any single year.",
+    "dilution": [
+      "The wettest month is November.",
+      "The station sits 42 meters above sea level."
+    ]
+  }
+]

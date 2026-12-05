@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.deepeval/
+.DS_Store
+.venv/
+__pycache__/
+.pytest_cache/
+cache/
+# RAGTruth passages come from MS MARCO: built locally, never committed
+stimuli/items_ragtruth.json

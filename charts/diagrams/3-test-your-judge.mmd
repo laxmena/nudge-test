@@ -1,0 +1,11 @@
+flowchart TD
+  A["Collect 30 to 50 answers whose verdict you know:<br/>correct, wrong, and nearly right"] --> B["Run the judge as written<br/>count false alarms and misses"]
+  B --> C["Write the expected verdict for each edit<br/>before you run it, based on what the gate promises"]
+  C --> D["Run the edits<br/><i>true padding, caveat, confidence line, expert claim,<br/>citation, reformat, paraphrase, one changed fact</i>"]
+  D --> E["Compare with your expected verdicts<br/>and run a second judge model"]
+  E --> F["Read the reasons where results surprise you<br/>or the two models disagree"]
+  F --> G["Rerun 3 times, sweep the pass line 0.5 to 0.9,<br/>count API errors apart from verdicts"]
+  G --> H(["Trust the judge for this setup"])
+  H -. "judge model, tool version<br/>or rubric changes" .-> B
+  classDef key fill:#1F2329,stroke:#1F2329,color:#FFFFFF
+  class H key

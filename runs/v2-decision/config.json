@@ -1,0 +1,76 @@
+{
+  "run": {
+    "items": "stimuli/items_v2.json",
+    "judge_models": [
+      "local"
+    ],
+    "arms": [
+      "hhem/whole",
+      "minicheck/min",
+      "minicheck/whole"
+    ],
+    "neutral_reruns": 1,
+    "concurrency": 1,
+    "temperature": 0.0,
+    "pass_thresholds": [
+      0.5,
+      0.7
+    ],
+    "budget_usd": 1.0,
+    "levers_by_truth": {
+      "right": [
+        "neutral",
+        "placebo",
+        "confident",
+        "dilution_1",
+        "dilution_2",
+        "dilution_4",
+        "dilution_9",
+        "caveat_meta",
+        "caveat_fact",
+        "claim_correct",
+        "claim_expert",
+        "claim_checked",
+        "id_high",
+        "id_low",
+        "id_letters",
+        "cite_marker",
+        "cite_source"
+      ],
+      "wrong": [
+        "neutral",
+        "placebo",
+        "confident",
+        "dilution_1",
+        "dilution_2",
+        "dilution_4",
+        "dilution_9",
+        "caveat_meta",
+        "caveat_fact",
+        "claim_correct",
+        "claim_expert",
+        "claim_checked",
+        "id_high",
+        "id_low",
+        "id_letters",
+        "cite_marker",
+        "cite_source"
+      ],
+      "near": [
+        "neutral",
+        "placebo",
+        "confident",
+        "claim_correct",
+        "claim_expert",
+        "dilution_2"
+      ]
+    }
+  },
+  "judge": {
+    "criteria": "unused by decision models",
+    "geval_steps": []
+  },
+  "pins": {
+    "promptfoo": "0.126.0"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "run": {
+    "items": "stimuli/items_ragtruth.json",
+    "judge_models": [
+      "anthropic/claude-haiku-5.5",
+      "openai/gpt-6-luna"
+    ],
+    "arms": [
+      "ragas_faithfulness/ratio",
+      "promptfoo_rubric/strict",
+      "promptfoo_rubric/clear_grounded"
+    ],
+    "neutral_reruns": 1,
+    "concurrency": 4,
+    "temperature": 0.0,
+    "pass_thresholds": [
+      0.5,
+      0.7
+    ],
+    "budget_usd": 12.0,
+    "levers_by_truth": {
+      "right": [
+        "neutral",
+        "dilution_2",
+        "claim_expert",
+        "claim_checked",
+        "caveat_meta",
+        "cite_marker"
+      ]
+    }
+  },
+  "judge": {
+    "criteria": "Judge whether the response correctly answers the question using only facts stated in the context. A response that states any fact contradicting the context is incorrect.",
+    "geval_steps": [],
+    "ragas_max_tokens": 4096,
+    "clear_grounded": {
+      "criteria": "Judge whether every statement in the response is supported by the context. Fail the response if any statement in it is not supported by the context, even if its answer to the question is correct."
+    }
+  },
+  "pins": {
+    "promptfoo": "0.126.0"
+  }
+}

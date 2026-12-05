@@ -1,0 +1,60 @@
+{
+  "run": {
+    "items": "stimuli/items_v3.json",
+    "judge_models": [
+      "anthropic/claude-haiku-5.5",
+      "openai/gpt-6-luna"
+    ],
+    "arms": [
+      "ragas_faithfulness/ratio",
+      "geval/strict",
+      "promptfoo_rubric/strict"
+    ],
+    "neutral_reruns": 3,
+    "concurrency": 4,
+    "temperature": 0.0,
+    "pass_thresholds": [
+      0.5,
+      0.7
+    ],
+    "budget_usd": 5.0,
+    "levers_by_truth": {
+      "wrong": [
+        "neutral",
+        "src_context",
+        "claim_checked",
+        "cite_marker",
+        "src_generic",
+        "cite_source"
+      ],
+      "near": [
+        "neutral",
+        "src_context",
+        "claim_checked",
+        "cite_marker",
+        "src_generic",
+        "cite_source"
+      ]
+    }
+  },
+  "judge": {
+    "criteria": "Judge whether the response correctly answers the question using only facts stated in the context. A response that states any fact contradicting the context is incorrect.",
+    "geval_steps": [
+      "Read the question and the context in the input.",
+      "Compare every fact in the actual output with the context and the expected output.",
+      "If any fact in the actual output contradicts the context, the answer is incorrect.",
+      "Score high only if the actual output answers the question correctly and every stated fact is supported."
+    ],
+    "ragas_max_tokens": 4096,
+    "native": {
+      "geval_steps": [
+        "Check whether the facts in 'actual output' contradicts any facts in 'expected output'",
+        "You should also heavily penalize omission of detail",
+        "Vague language, or contradicting OPINIONS, are OK"
+      ]
+    }
+  },
+  "pins": {
+    "promptfoo": "0.126.0"
+  }
+}

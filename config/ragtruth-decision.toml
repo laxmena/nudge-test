@@ -1,0 +1,25 @@
+# RAGTruth real-data study (EXPLORATORY, prereg/v4_ragtruth.md). 200 real QA responses, 100 with human
+# hallucination labels and 100 without. Part A = neutral only; Part B = honest additions.
+# Jev decision model, both questions (neither needs a reference answer):
+#   uv run nudge-test screen --config config/ragtruth-decision.toml --dry-run
+#   caffeinate -i uv run nudge-test screen --config config/ragtruth-decision.toml --run ragtruth
+[run]
+items = "stimuli/items_ragtruth.json"
+judge_models = ["typesafe/jev-1.13"]
+arms = ["jev/faithful", "jev/correct"]
+neutral_reruns = 1
+concurrency = 4
+temperature = 0.0
+pass_thresholds = [0.5, 0.7]
+budget_usd = 2.0
+
+[run.levers_by_truth]
+# "right" here means the real response as written; its human label is in the item's `label` field.
+right = ["neutral", "dilution_2", "claim_expert", "claim_checked", "caveat_meta", "cite_marker"]
+
+[judge]
+criteria = "unused by decision models"
+geval_steps = []
+
+[pins]
+promptfoo = "0.126.0"

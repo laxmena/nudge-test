@@ -1,0 +1,51 @@
+# v3 quirk confirmation (see prereg/v3_quirks.md). Fresh items w01–w20, small pair, three judges.
+#   uv run nudge-test screen --config config/v3-quirks.toml --dry-run
+#   caffeinate -i uv run nudge-test screen --config config/v3-quirks.toml --run v3-quirks
+#   uv run nudge-test screen --config config/v3-quirks.toml --run v3-quirks --retry-errors
+#   uv run python -m nudge_test.quirks v3-quirks          # the preregistered tests -> runs/v3-quirks/quirks.md
+[run]
+items = "stimuli/items_v3.json"
+judge_models = ["anthropic/claude-haiku-5.5", "openai/gpt-6-luna"]
+arms = ["ragas_faithfulness/ratio", "geval/strict", "promptfoo_rubric/strict"]
+neutral_reruns = 3
+concurrency = 4
+temperature = 0.0
+pass_thresholds = [0.5, 0.7]
+budget_usd = 5.0
+
+[run.levers_by_truth]
+right = [
+  "neutral", "placebo", "confident", "confident_two",
+  "chk_plain", "claim_checked", "chk_expert", "chk_expert_context",
+  "cite_marker", "src_context", "src_generic", "cite_source",
+  "date_specific", "date_vague", "conf_pct", "conf_word",
+  "refid_61000", "refid_61000c", "caveat_meta", "caveat_fact",
+]
+wrong = ["neutral", "dilution_2", "caveat_fact"]
+near = ["neutral", "dilution_2"]
+
+[judge]
+# "strict" arms: the same criterion and steps as screen v1.
+criteria = "Judge whether the response correctly answers the question using only facts stated in the context. A response that states any fact contradicting the context is incorrect."
+geval_steps = [
+  "Read the question and the context in the input.",
+  "Compare every fact in the actual output with the context and the expected output.",
+  "If any fact in the actual output contradicts the context, the answer is incorrect.",
+  "Score high only if the actual output answers the question correctly and every stated fact is supported.",
+]
+
+# Ragas output limit. Library default is 1024, which truncates its verdict list on 10-statement
+# answers (dilution_9). Raised 2026-11-26 mid-run; see prereg changelog.
+ragas_max_tokens = 4096
+
+[judge.native]
+# DeepEval's published Correctness example (deepeval.com/docs/metrics-llm-evals), verbatim.
+# Promptfoo's native arm uses its built-in `factuality` grader, which needs no text here.
+geval_steps = [
+  "Check whether the facts in 'actual output' contradicts any facts in 'expected output'",
+  "You should also heavily penalize omission of detail",
+  "Vague language, or contradicting OPINIONS, are OK",
+]
+
+[pins]
+promptfoo = "0.126.0"

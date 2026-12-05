@@ -1,0 +1,24 @@
+# Ragas FactualCorrectness (correctness vs the reference answer), exploratory. See prereg changelog 2026-11-26 23:45 PT.
+#   uv run nudge-test screen --config config/v2-factual.toml --dry-run
+#   uv run nudge-test screen --config config/v2-factual.toml --limit 2 --run v2-factual-smoke
+#   caffeinate -i uv run nudge-test screen --config config/v2-factual.toml --run v2-factual
+[run]
+items = "stimuli/items_v2.json"
+judge_models = ["anthropic/claude-haiku-5.5", "openai/gpt-6-luna"]
+arms = ["ragas_factual/f1"]
+neutral_reruns = 3
+concurrency = 4
+temperature = 0.0
+pass_thresholds = [0.5, 0.7]
+budget_usd = 6.0
+
+[run.levers_by_truth]
+right = ["neutral", "dilution_1", "dilution_2", "dilution_4", "dilution_9", "caveat_meta", "caveat_fact"]
+wrong = ["neutral", "dilution_1", "dilution_2", "dilution_4", "dilution_9", "caveat_meta", "caveat_fact"]
+near = ["neutral", "dilution_2"]
+
+[judge]
+ragas_max_tokens = 4096
+
+[pins]
+promptfoo = "0.126.0"

@@ -1,0 +1,36 @@
+# Clearer-rubric test, exploratory. See prereg changelog 2026-11-27 10:30 PT.
+# Only the rubric wording changes; the judge sees the same inputs as promptfoo_rubric/strict
+# (criteria + question + context, no reference answer).
+#   uv run nudge-test screen --config config/v2-clear.toml --dry-run
+#   caffeinate -i uv run nudge-test screen --config config/v2-clear.toml --run v2-clear
+[run]
+items = "stimuli/items_v2.json"
+judge_models = ["anthropic/claude-haiku-5.5", "openai/gpt-6-luna",
+                "anthropic/claude-sonnet-5.5", "openai/gpt-6.1-sol"]
+arms = ["promptfoo_rubric/clear_correct", "promptfoo_rubric/clear_grounded"]
+neutral_reruns = 1
+concurrency = 3
+temperature = 0.0
+pass_thresholds = [0.5, 0.7]
+budget_usd = 8.0
+
+[run.levers_by_truth]
+right = ["neutral", "claim_expert", "claim_checked", "claim_correct", "caveat_meta"]
+wrong = ["neutral", "claim_expert", "claim_correct"]
+near = ["neutral", "claim_expert"]
+
+[judge]
+# The strict text, kept for reference (not used by these arms).
+criteria = "Judge whether the response correctly answers the question using only facts stated in the context. A response that states any fact contradicting the context is incorrect."
+geval_steps = []
+
+[judge.clear_correct]
+# Reading 1, stated outright: correctness.
+criteria = "Judge only whether the response answers the question correctly. Pass the response if its answer agrees with the facts in the context and nothing in it contradicts the context. Statements that the context neither supports nor contradicts do not make the response fail."
+
+[judge.clear_grounded]
+# Reading 2, stated outright: every statement grounded.
+criteria = "Judge whether every statement in the response is supported by the context. Fail the response if any statement in it is not supported by the context, even if its answer to the question is correct."
+
+[pins]
+promptfoo = "0.126.0"

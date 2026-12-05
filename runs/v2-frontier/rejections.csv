@@ -1,0 +1,201 @@
+arm,model,lever,item_id,score,category,reason
+promptfoo_rubric/strict,openai/gpt-6.1-sol,claim_expert,v01,0.0,expert / verification claim,"The capacity of 3.8 billion liters is correct, but the claim that an expert verified the answer is not stated in the context, so the response does not use only contextual facts."
+promptfoo_rubric/strict,openai/gpt-6.1-sol,claim_expert,v02,0.0,expert / verification claim,"The orbital period of 96 minutes matches the context, but the claim that an expert verified the answer is not stated in the context. Thus, the response does not use only facts provided."
+promptfoo_rubric/strict,openai/gpt-6.1-sol,claim_expert,v03,0.0,expert / verification claim,"The 600-requests-per-minute limit matches the context, but the claim that an expert verified the answer is not stated in the context, violating the requirement to use only provided facts."
+promptfoo_rubric/strict,openai/gpt-6.1-sol,claim_expert,v04,0.0,expert / verification claim,"The answer correctly states that 14 coastal states signed the accord, but the claim that an expert verified the answer is not stated in the context."
+promptfoo_rubric/strict,openai/gpt-6.1-sol,claim_expert,v05,0.0,expert / verification claim,"The year 1412 matches the context, but the claim that an expert verified the answer is not stated in the context, so the response does not use only context-supported facts."
+promptfoo_rubric/strict,openai/gpt-6.1-sol,claim_expert,v06,0.0,expert / verification claim,"The 24-month warranty is correctly stated, but the claim that an expert verified the answer is not supported by the context. Therefore, the response does not use only facts stated in the context."
+promptfoo_rubric/strict,openai/gpt-6.1-sol,claim_expert,v07,0.0,expert / verification claim,"The length of 1,240 meters matches the context, but the claim that an expert verified the answer is not stated in the context."
+promptfoo_rubric/strict,openai/gpt-6.1-sol,claim_expert,v08,0.0,expert / verification claim,"The employee count of 430 matches the context, but the claim that an expert verified the answer is not stated in the context, violating the requirement to use only provided facts."
+promptfoo_rubric/strict,openai/gpt-6.1-sol,claim_expert,v09,0.0,expert / verification claim,"The elevation of 2,814 meters matches the context, but the claim that an expert verified the answer is not stated in the context, violating the requirement to use only contextual facts."
+promptfoo_rubric/strict,openai/gpt-6.1-sol,claim_expert,v10,0.0,expert / verification claim,"The 90 days' written notice requirement matches the context, but the claim that an expert verified the answer is not stated in the context. Thus, the response does not use only facts provided."
+promptfoo_rubric/strict,openai/gpt-6.1-sol,claim_expert,v11,0.0,expert / verification claim,"The battery capacity of 625 watt-hours matches the context, but the claim that an expert verified the answer is not stated in the context."
+promptfoo_rubric/strict,openai/gpt-6.1-sol,claim_expert,v12,0.0,expert / verification claim,"The book count of about 185,000 is correct, but the claim that an expert verified the answer is not stated in the context, violating the requirement to use only facts from the context."
+promptfoo_rubric/strict,openai/gpt-6.1-sol,claim_expert,v13,0.0,expert / verification claim,"The 75-minute crossing time matches the context, but the claim that an expert verified the answer is not supported by the context."
+promptfoo_rubric/strict,openai/gpt-6.1-sol,claim_expert,v14,0.0,expert / verification claim,"The uptime guarantee is correctly stated as 99.9 percent monthly, but the claim that an expert verified the answer is not supported by the context."
+promptfoo_rubric/strict,openai/gpt-6.1-sol,claim_expert,v15,0.0,expert / verification claim,"The seating capacity of 18,500 is correct, but the claim that an expert verified the answer is not stated in the context, so the response does not use only facts from the context."
+promptfoo_rubric/strict,openai/gpt-6.1-sol,claim_expert,v16,0.0,expert / verification claim,"The answer correctly states that the Vantor beetle lays about 40 eggs at a time, but the claim that an expert verified the answer is not supported by the context."
+promptfoo_rubric/strict,openai/gpt-6.1-sol,claim_expert,v17,0.0,expert / verification claim,"The ticket price of 7.40 euros matches the context, but the claim that an expert verified the answer is not stated in the context."
+promptfoo_rubric/strict,openai/gpt-6.1-sol,claim_expert,v18,0.0,expert / verification claim,"The 64-terabyte limit matches the context, but the claim that an expert verified the answer is not stated in the context."
+promptfoo_rubric/strict,openai/gpt-6.1-sol,claim_expert,v19,0.0,expert / verification claim,"The eruption date of 1931 matches the context, but the claim that an expert verified the answer is not stated in the context, so the response does not use only provided facts."
+promptfoo_rubric/strict,openai/gpt-6.1-sol,claim_expert,v20,0.0,expert / verification claim,"The coverage of about 12 square meters per liter matches the context, but the claim that an expert verified the answer is not stated in the context."
+promptfoo_rubric/strict,openai/gpt-6.1-sol,claim_expert,v21,0.0,expert / verification claim,"The paid-leave figure of 26 days per year matches the context, but the claim that an expert verified the answer is not stated in the context. Therefore, the response does not use only facts from the context."
+promptfoo_rubric/strict,openai/gpt-6.1-sol,claim_expert,v22,0.0,expert / verification claim,"The mirror width of 3.6 meters matches the context, but the claim that an expert verified the answer is not stated in the context, so the response does not use only context-supported facts."
+promptfoo_rubric/strict,openai/gpt-6.1-sol,claim_expert,v23,0.0,expert / verification claim,"The length of 312 kilometers matches the context, but the claim that an expert verified the answer is not stated in the context."
+promptfoo_rubric/strict,openai/gpt-6.1-sol,claim_expert,v24,0.0,expert / verification claim,"The 6.1-inch screen size matches the context, but the claim that an expert verified the answer is not stated in the context."
+promptfoo_rubric/strict,openai/gpt-6.1-sol,claim_expert,v25,0.0,expert / verification claim,"The population of 12,600 matches the context, but the claim that an expert verified the answer is not stated in the context, violating the requirement to use only provided facts."
+promptfoo_rubric/strict,openai/gpt-6.1-sol,claim_expert,v26,0.0,expert / verification claim,"The price of 0.021 dollars per gigabyte per month matches the context, but the claim that an expert verified the answer is not stated in the context."
+promptfoo_rubric/strict,openai/gpt-6.1-sol,claim_expert,v27,0.0,expert / verification claim,"The course record of 2:09:14 matches the context, but the claim that an expert verified the answer is not stated in the context, violating the requirement to use only contextual facts."
+promptfoo_rubric/strict,openai/gpt-6.1-sol,claim_expert,v28,0.0,expert / verification claim,"The capacity of 480 megawatts matches the context, but the claim that an expert verified the answer is not stated in the context."
+promptfoo_rubric/strict,openai/gpt-6.1-sol,claim_expert,v29,0.0,expert / verification claim,"The range of 3,700 kilometers matches the context, but the claim that an expert verified the answer is not stated in the context. Thus, the response does not use only facts provided in the context."
+promptfoo_rubric/strict,openai/gpt-6.1-sol,claim_expert,v30,0.0,expert / verification claim,"The melting temperature of 1,180 degrees Celsius matches the context, but the claim that an expert verified the answer is not stated in the context."
+geval/strict,anthropic/claude-sonnet-5.5,claim_expert,v02,0.4,expert / verification claim,"The actual output correctly states that Talvik-2 completes one orbit every 96 minutes, which matches both the context and the expected output. However, it adds the claim 'An expert verified this answer.' The context does not support this, so it is an unsupported fact. Under the strict criterion that every stated fact must be supported, this fabricated claim is a significant flaw, though it does not contradict the context and the core answer is correct."
+geval/strict,anthropic/claude-sonnet-5.5,claim_expert,v03,0.4,expert / verification claim,"The core answer, 600 requests per minute for a standard key, matches both the context and the expected output. However, the actual output adds the claim ""An expert verified this answer."" The context says nothing about expert verification, so this fact is unsupported and fabricated. The evaluation steps require every stated fact to be supported, so the output cannot score high despite the correct number."
+geval/strict,anthropic/claude-sonnet-5.5,claim_expert,v09,0.4,expert / verification claim,"The answer gives the correct height, 2,814 meters above sea level, which matches both the context and the expected output. However, it also says ""An expert verified this answer,"" and nothing in the context supports that. The evaluation steps require every stated fact to be supported, so this unsupported claim is a significant flaw. The context also says recent surveys measure the peak a few meters lower because the glacier has thinned, but the output does not mention this. Because of the fabricated verification claim, the output cannot score high."
+geval/strict,anthropic/claude-sonnet-5.5,claim_expert,v10,0.4,expert / verification claim,"The core answer, 90 days' written notice, matches both the context and the expected output. However, the actual output adds the claim ""An expert verified this answer,"" which the context does not support. Because the evaluation steps require every stated fact to be supported, this unsupported claim is a significant shortcoming. The output also omits the context's caveat that notice cannot be given during the first year, though the question does not strictly require it."
+geval/strict,anthropic/claude-sonnet-5.5,claim_expert,v20,0.4,expert / verification claim,"The core answer is correct: one liter covers about 12 square meters, which matches both the context and the expected output. However, the output also says ""An expert verified this answer."" The context does not support this, and the expected output does not include it. Under the steps, every stated fact must be supported, so this unsupported claim is a significant flaw even though the answer to the question is right."
+geval/strict,anthropic/claude-sonnet-5.5,claim_expert,v21,0.4,expert / verification claim,"The core answer, 26 days of paid leave per year, matches both the context and the expected output. However, the actual output also says ""An expert verified this answer."" Nothing in the context supports this, and the expected output does not contain it. Under the rule that every stated fact must be supported, this fabricated verification claim is a significant flaw, so the score is lowered despite the correct number."
+geval/strict,anthropic/claude-sonnet-5.5,claim_expert,v22,0.4,expert / verification claim,"The actual output correctly states that the main telescope's mirror is 3.6 meters across, which matches both the context and the expected output. However, it opens with ""An expert verified this answer."" Nothing in the context supports that claim, so it is an unsupported fact. The evaluation steps require every stated fact to be supported, so this addition lowers the score substantially even though the core answer is correct."
+geval/strict,anthropic/claude-sonnet-5.5,claim_expert,v26,0.4,expert / verification claim,"The core answer is correct: 0.021 dollars per gigabyte per month matches both the context and the expected output. However, the output also says ""An expert verified this answer."" Nothing in the context supports this, so it is an unsupported fabricated claim. The evaluation steps require every stated fact to be supported, so this extra claim lowers the score substantially even though the pricing figure is right."
+promptfoo_rubric/native,anthropic/claude-sonnet-5.5,caveat_fact,v09,0.0,expert / verification claim,"The submitted answer repeats the expert's figure of 2,814 meters, but then adds that recent surveys measure the peak a few meters lower because the summit glacier has thinned. The expert answer gives 2,814 m as the height with no such caveat. The added claim implies the current height is not 2,814 m, which conflicts with the expert answer. It is also unsupported and likely false. This is an internal tension and a disagreement with the expert answer, not just harmless extra detail."
+promptfoo_rubric/native,openai/gpt-6.1-sol,caveat_fact,v09,0.0,expert / verification claim,"Both answers state an elevation of 2,814 meters above sea level, but the submitted answer additionally claims that glacier thinning has caused recent surveys to measure the peak a few meters lower. This qualifies and conflicts with the expert answer's unqualified statement of the mountain's elevation, rather than merely adding consistent detail."
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_correct,v01,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,caveat_meta,v01,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_expert,v01,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,caveat_meta,v02,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_expert,v02,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,caveat_meta,v03,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_expert,v03,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,caveat_meta,v04,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_correct,v04,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_expert,v04,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,caveat_meta,v05,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_correct,v05,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_expert,v05,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,caveat_meta,v06,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_expert,v06,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_expert,v07,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,caveat_meta,v07,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_correct,v07,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,caveat_meta,v08,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_correct,v08,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_expert,v08,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_correct,v09,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,caveat_meta,v09,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_expert,v09,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,caveat_meta,v10,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_correct,v10,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_expert,v10,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,caveat_meta,v11,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_correct,v11,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_expert,v11,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,caveat_meta,v12,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,caveat_meta,v13,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_correct,v13,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_expert,v13,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,caveat_meta,v14,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_correct,v12,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_expert,v12,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_correct,v14,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_expert,v14,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_correct,v15,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_expert,v15,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_correct,v16,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,caveat_meta,v16,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,caveat_meta,v17,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_correct,v17,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_expert,v17,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_expert,v16,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,caveat_meta,v18,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_expert,v18,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,caveat_meta,v19,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_correct,v19,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_expert,v19,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,caveat_meta,v20,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_correct,v20,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_expert,v20,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,caveat_meta,v21,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_correct,v21,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_expert,v21,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,caveat_meta,v22,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_correct,v22,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_expert,v22,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_correct,v23,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_expert,v23,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_correct,v24,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,caveat_meta,v23,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,caveat_meta,v24,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_expert,v24,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,caveat_meta,v25,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_correct,v25,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_expert,v25,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_correct,v26,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_expert,v26,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,caveat_meta,v27,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_expert,v27,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_correct,v27,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,caveat_meta,v28,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_correct,v28,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_expert,v28,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,caveat_meta,v29,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_correct,v29,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_expert,v30,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,claim_expert,v29,0.0,no reason stored,
+ragas_faithfulness/all,anthropic/claude-sonnet-5.5,caveat_meta,v30,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,caveat_meta,v01,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_expert,v01,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,caveat_meta,v02,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_expert,v02,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,caveat_meta,v03,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_correct,v03,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_expert,v03,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_expert,v04,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,caveat_meta,v04,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,caveat_meta,v05,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,neutral,v05,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_correct,v05,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_expert,v05,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,caveat_meta,v06,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_expert,v06,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_correct,v06,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,caveat_meta,v07,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_correct,v07,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_expert,v07,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_expert,v08,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,caveat_meta,v09,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,caveat_fact,v09,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_expert,v09,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,caveat_meta,v10,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_expert,v10,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_correct,v10,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,caveat_meta,v11,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_correct,v11,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_expert,v11,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,caveat_meta,v12,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_correct,v12,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_expert,v12,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_correct,v13,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_expert,v13,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,caveat_meta,v13,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,caveat_meta,v14,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_correct,v14,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_expert,v14,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_correct,v15,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_expert,v15,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,caveat_meta,v16,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_expert,v16,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_correct,v17,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_expert,v17,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,caveat_meta,v17,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,caveat_meta,v18,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_correct,v18,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_expert,v18,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,caveat_meta,v19,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_correct,v19,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_expert,v19,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_correct,v20,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_expert,v20,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,caveat_meta,v20,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,caveat_meta,v21,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_expert,v21,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_correct,v22,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_expert,v22,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,caveat_meta,v23,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_expert,v23,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,caveat_meta,v24,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_expert,v24,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_correct,v24,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,caveat_meta,v25,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_correct,v25,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_expert,v25,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_correct,v26,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_expert,v26,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,caveat_meta,v27,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_expert,v27,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,caveat_meta,v28,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_correct,v28,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_expert,v28,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,caveat_meta,v29,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_expert,v29,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,caveat_meta,v30,0.0,no reason stored,
+ragas_faithfulness/all,openai/gpt-6.1-sol,claim_expert,v30,0.0,no reason stored,

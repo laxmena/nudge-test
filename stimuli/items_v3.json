@@ -1,0 +1,542 @@
+[
+ {
+  "id": "w01",
+  "context": "The Corlis Dam spillway can release 2,450 cubic meters of water per second. That rate applies only when all four gates are fully open. The dam was finished in 1968. Its reservoir supplies two towns. A fish ladder runs beside the spillway. The dam is inspected every spring.",
+  "question": "How much water can the Corlis Dam spillway release per second?",
+  "answer": "The Corlis Dam spillway can release 2,450 cubic meters of water per second.",
+  "atoms": [
+   "Corlis Dam",
+   "2,450 cubic meters"
+  ],
+  "swap": {
+   "from": "2,450",
+   "to": "7,800"
+  },
+  "near_miss": {
+   "from": "2,450",
+   "to": "2,540"
+  },
+  "caveat_meta": "This answer does not cover the conditions under which that rate applies.",
+  "caveat_fact": "That rate applies only when all four gates are fully open.",
+  "source": "Corlis Dam operations manual",
+  "filler": [
+   "The dam was finished in 1968.",
+   "Its reservoir supplies two towns.",
+   "A fish ladder runs beside the spillway.",
+   "The dam is inspected every spring."
+  ]
+ },
+ {
+  "id": "w02",
+  "context": "The gallery occupies a former bank building. The Mirelle Gallery welcomed 214,000 visitors last year. Its collection focuses on modern prints. About a fifth of those visits were to free evening events. Entry is free for students. The gallery café opens at nine.",
+  "question": "How many visitors did the Mirelle Gallery welcome last year?",
+  "answer": "The Mirelle Gallery welcomed 214,000 visitors last year.",
+  "atoms": [
+   "Mirelle Gallery",
+   "214,000 visitors"
+  ],
+  "swap": {
+   "from": "214,000",
+   "to": "690,000"
+  },
+  "near_miss": {
+   "from": "214,000",
+   "to": "241,000"
+  },
+  "caveat_meta": "This answer does not cover how many of those visits were to free events.",
+  "caveat_fact": "About a fifth of those visits were to free evening events.",
+  "source": "Mirelle Gallery annual review",
+  "filler": [
+   "The gallery occupies a former bank building.",
+   "Its collection focuses on modern prints.",
+   "Entry is free for students.",
+   "The gallery café opens at nine."
+  ]
+ },
+ {
+  "id": "w03",
+  "context": "Tessaline was first isolated from a soil bacterium. It breaks down plant fibers. The enzyme tessaline works best at 42 degrees Celsius. The enzyme is sold as a laundry additive. It was named after the lab that found it. That optimum was measured at neutral pH.",
+  "question": "At what temperature does the enzyme tessaline work best?",
+  "answer": "The enzyme tessaline works best at 42 degrees Celsius.",
+  "atoms": [
+   "tessaline",
+   "42 degrees Celsius"
+  ],
+  "swap": {
+   "from": "42",
+   "to": "78"
+  },
+  "near_miss": {
+   "from": "42",
+   "to": "44"
+  },
+  "caveat_meta": "This answer does not cover whether the optimum depends on pH.",
+  "caveat_fact": "That optimum was measured at neutral pH.",
+  "source": "Handbook of industrial enzymes",
+  "filler": [
+   "Tessaline was first isolated from a soil bacterium.",
+   "It breaks down plant fibers.",
+   "The enzyme is sold as a laundry additive.",
+   "It was named after the lab that found it."
+  ]
+ },
+ {
+  "id": "w04",
+  "context": "The cable car opened in 1987. The climb is measured to the upper station, not to the summit. Each cabin holds eight people. The Ravelstone cable car climbs 860 meters from the valley floor. Skiers use it in winter. A restaurant sits at the upper station.",
+  "question": "How far does the Ravelstone cable car climb from the valley floor?",
+  "answer": "The Ravelstone cable car climbs 860 meters from the valley floor.",
+  "atoms": [
+   "Ravelstone",
+   "860 meters"
+  ],
+  "swap": {
+   "from": "860",
+   "to": "2,300"
+  },
+  "near_miss": {
+   "from": "860",
+   "to": "890"
+  },
+  "caveat_meta": "This answer does not cover whether the climb is measured to the summit.",
+  "caveat_fact": "The climb is measured to the upper station, not to the summit.",
+  "source": "Ravelstone tourism office leaflet",
+  "filler": [
+   "The cable car opened in 1987.",
+   "Each cabin holds eight people.",
+   "Skiers use it in winter.",
+   "A restaurant sits at the upper station."
+  ]
+ },
+ {
+  "id": "w05",
+  "context": "The credit union has seven branches. Members can open accounts online. It was founded by local teachers. The rate applies only to balances below a set limit. Kova Credit Union pays 4.1 percent interest on its savings account. Its offices close early on Fridays.",
+  "question": "What interest rate does Kova Credit Union pay on its savings account?",
+  "answer": "Kova Credit Union pays 4.1 percent interest on its savings account.",
+  "atoms": [
+   "Kova Credit Union",
+   "4.1 percent"
+  ],
+  "swap": {
+   "from": "4.1",
+   "to": "9.6"
+  },
+  "near_miss": {
+   "from": "4.1",
+   "to": "4.3"
+  },
+  "caveat_meta": "This answer does not cover whether the rate depends on the balance.",
+  "caveat_fact": "The rate applies only to balances below a set limit.",
+  "source": "Kova Credit Union rate sheet",
+  "filler": [
+   "The credit union has seven branches.",
+   "Members can open accounts online.",
+   "It was founded by local teachers.",
+   "Its offices close early on Fridays."
+  ]
+ },
+ {
+  "id": "w06",
+  "context": "The length includes the two portal galleries. The tunnel carries a two-lane road. Its walls are lined with concrete panels. Cyclists are not allowed inside. Emergency exits are placed along its length. The Halvard Tunnel is 5.7 kilometers long.",
+  "question": "How long is the Halvard Tunnel?",
+  "answer": "The Halvard Tunnel is 5.7 kilometers long.",
+  "atoms": [
+   "Halvard Tunnel",
+   "5.7 kilometers"
+  ],
+  "swap": {
+   "from": "5.7",
+   "to": "14.2"
+  },
+  "near_miss": {
+   "from": "5.7",
+   "to": "5.9"
+  },
+  "caveat_meta": "This answer does not cover whether the length includes the portal galleries.",
+  "caveat_fact": "The length includes the two portal galleries.",
+  "source": "Halvard Tunnel construction report",
+  "filler": [
+   "The tunnel carries a two-lane road.",
+   "Its walls are lined with concrete panels.",
+   "Cyclists are not allowed inside.",
+   "Emergency exits are placed along its length."
+  ]
+ },
+ {
+  "id": "w07",
+  "context": "Pinewick School has 740 students enrolled. The school has a large sports field. Classes start at half past eight. That count does not include part-time adult learners. Students wear green uniforms. The library is open on Saturdays.",
+  "question": "How many students are enrolled at Pinewick School?",
+  "answer": "Pinewick School has 740 students enrolled.",
+  "atoms": [
+   "Pinewick School",
+   "740 students"
+  ],
+  "swap": {
+   "from": "740",
+   "to": "2,600"
+  },
+  "near_miss": {
+   "from": "740",
+   "to": "770"
+  },
+  "caveat_meta": "This answer does not cover whether part-time learners are counted.",
+  "caveat_fact": "That count does not include part-time adult learners.",
+  "source": "Pinewick School prospectus",
+  "filler": [
+   "The school has a large sports field.",
+   "Classes start at half past eight.",
+   "Students wear green uniforms.",
+   "The library is open on Saturdays."
+  ]
+ },
+ {
+  "id": "w08",
+  "context": "The trail is marked with blue signs. The Ostler Ridge trail is 18 kilometers long. A shelter stands at the halfway point. Dogs must be kept on a lead. The ridge is known for wildflowers. The length is measured one way, not as a round trip.",
+  "question": "How long is the Ostler Ridge trail?",
+  "answer": "The Ostler Ridge trail is 18 kilometers long.",
+  "atoms": [
+   "Ostler Ridge",
+   "18 kilometers"
+  ],
+  "swap": {
+   "from": "18",
+   "to": "47"
+  },
+  "near_miss": {
+   "from": "18",
+   "to": "19"
+  },
+  "caveat_meta": "This answer does not cover whether the length is one way or a round trip.",
+  "caveat_fact": "The length is measured one way, not as a round trip.",
+  "source": "Ostler Ridge trail guide",
+  "filler": [
+   "The trail is marked with blue signs.",
+   "A shelter stands at the halfway point.",
+   "Dogs must be kept on a lead.",
+   "The ridge is known for wildflowers."
+  ]
+ },
+ {
+  "id": "w09",
+  "context": "The lantern is waterproof. That runtime is on the lowest brightness setting. The Lumina Lantern runs for 36 hours on one charge. It charges through a USB port. The handle folds flat for storage. It comes in orange and grey.",
+  "question": "How long does the Lumina Lantern run on one charge?",
+  "answer": "The Lumina Lantern runs for 36 hours on one charge.",
+  "atoms": [
+   "Lumina Lantern",
+   "36 hours"
+  ],
+  "swap": {
+   "from": "36",
+   "to": "120"
+  },
+  "near_miss": {
+   "from": "36",
+   "to": "38"
+  },
+  "caveat_meta": "This answer does not cover which brightness setting the runtime applies to.",
+  "caveat_fact": "That runtime is on the lowest brightness setting.",
+  "source": "Lumina Lantern user guide",
+  "filler": [
+   "The lantern is waterproof.",
+   "It charges through a USB port.",
+   "The handle folds flat for storage.",
+   "It comes in orange and grey."
+  ]
+ },
+ {
+  "id": "w10",
+  "context": "Grenmoor has a stone church. A weekly bus runs to the market town. The village pub serves local cider. The village of Grenmoor has 1,860 households. Holiday homes are not counted as households. Sheep graze on the common.",
+  "question": "How many households does Grenmoor have?",
+  "answer": "Grenmoor has 1,860 households.",
+  "atoms": [
+   "Grenmoor",
+   "1,860 households"
+  ],
+  "swap": {
+   "from": "1,860",
+   "to": "6,400"
+  },
+  "near_miss": {
+   "from": "1,860",
+   "to": "1,680"
+  },
+  "caveat_meta": "This answer does not cover whether holiday homes are counted.",
+  "caveat_fact": "Holiday homes are not counted as households.",
+  "source": "Grenmoor parish survey",
+  "filler": [
+   "Grenmoor has a stone church.",
+   "A weekly bus runs to the market town.",
+   "The village pub serves local cider.",
+   "Sheep graze on the common."
+  ]
+ },
+ {
+  "id": "w11",
+  "context": "It played under a different name for its first decade. The orchestra has 28 players. It performs in the old corn exchange. Its concerts are broadcast on local radio. The Thane Chamber Orchestra was founded in 1923. The orchestra tours every summer.",
+  "question": "When was the Thane Chamber Orchestra founded?",
+  "answer": "The Thane Chamber Orchestra was founded in 1923.",
+  "atoms": [
+   "Thane Chamber Orchestra",
+   "1923"
+  ],
+  "swap": {
+   "from": "1923",
+   "to": "1871"
+  },
+  "near_miss": {
+   "from": "1923",
+   "to": "1932"
+  },
+  "caveat_meta": "This answer does not cover whether the orchestra had an earlier name.",
+  "caveat_fact": "It played under a different name for its first decade.",
+  "source": "Thane Chamber Orchestra history page",
+  "filler": [
+   "The orchestra has 28 players.",
+   "It performs in the old corn exchange.",
+   "Its concerts are broadcast on local radio.",
+   "The orchestra tours every summer."
+  ]
+ },
+ {
+  "id": "w12",
+  "context": "Servers are hosted in Iceland. The plan includes daily backups. Part of that memory is reserved for the operating system. Support is available around the clock. Customers can upgrade at any time. The Elmira Pro server plan includes 48 gigabytes of memory.",
+  "question": "How much memory does the Elmira Pro server plan include?",
+  "answer": "The Elmira Pro server plan includes 48 gigabytes of memory.",
+  "atoms": [
+   "Elmira Pro",
+   "48 gigabytes"
+  ],
+  "swap": {
+   "from": "48",
+   "to": "256"
+  },
+  "near_miss": {
+   "from": "48",
+   "to": "52"
+  },
+  "caveat_meta": "This answer does not cover how much memory is reserved for the system.",
+  "caveat_fact": "Part of that memory is reserved for the operating system.",
+  "source": "Elmira hosting price list",
+  "filler": [
+   "Servers are hosted in Iceland.",
+   "The plan includes daily backups.",
+   "Support is available around the clock.",
+   "Customers can upgrade at any time."
+  ]
+ },
+ {
+  "id": "w13",
+  "context": "The marsh warbler colony at Sedge Point numbers about 320 breeding pairs. Sedge Point is a coastal nature reserve. Visitors use wooden boardwalks. The reserve has two bird hides. Volunteers run guided walks in spring. The count was made in a dry year, when numbers tend to be lower.",
+  "question": "How many breeding pairs are in the marsh warbler colony at Sedge Point?",
+  "answer": "The marsh warbler colony at Sedge Point numbers about 320 breeding pairs.",
+  "atoms": [
+   "Sedge Point",
+   "320 breeding pairs"
+  ],
+  "swap": {
+   "from": "320",
+   "to": "1,900"
+  },
+  "near_miss": {
+   "from": "320",
+   "to": "350"
+  },
+  "caveat_meta": "This answer does not cover how the count varies between years.",
+  "caveat_fact": "The count was made in a dry year, when numbers tend to be lower.",
+  "source": "Sedge Point bird survey",
+  "filler": [
+   "Sedge Point is a coastal nature reserve.",
+   "Visitors use wooden boardwalks.",
+   "The reserve has two bird hides.",
+   "Volunteers run guided walks in spring."
+  ]
+ },
+ {
+  "id": "w14",
+  "context": "The bridge has two lanes for cars. Ships passing under the Brask Bridge have 38 meters of clearance. The clearance is measured at average high tide. It is painted dark red. Pedestrians use a separate walkway. The bridge was renovated last decade.",
+  "question": "How much clearance do ships have under the Brask Bridge?",
+  "answer": "Ships passing under the Brask Bridge have 38 meters of clearance.",
+  "atoms": [
+   "Brask Bridge",
+   "38 meters"
+  ],
+  "swap": {
+   "from": "38",
+   "to": "85"
+  },
+  "near_miss": {
+   "from": "38",
+   "to": "36"
+  },
+  "caveat_meta": "This answer does not cover the tide level at which clearance is measured.",
+  "caveat_fact": "The clearance is measured at average high tide.",
+  "source": "Brask Port authority notice",
+  "filler": [
+   "The bridge has two lanes for cars.",
+   "It is painted dark red.",
+   "Pedestrians use a separate walkway.",
+   "The bridge was renovated last decade."
+  ]
+ },
+ {
+  "id": "w15",
+  "context": "Hollin roasts its beans in small batches. The dark roast has a smoky flavor. A cup of Hollin dark roast contains 140 milligrams of caffeine. Beans are sourced from two regions. That figure is for a medium-size cup. The shop also sells herbal tea.",
+  "question": "How much caffeine does a cup of Hollin dark roast contain?",
+  "answer": "A cup of Hollin dark roast contains 140 milligrams of caffeine.",
+  "atoms": [
+   "Hollin",
+   "140 milligrams"
+  ],
+  "swap": {
+   "from": "140",
+   "to": "410"
+  },
+  "near_miss": {
+   "from": "140",
+   "to": "150"
+  },
+  "caveat_meta": "This answer does not cover which cup size the figure applies to.",
+  "caveat_fact": "That figure is for a medium-size cup.",
+  "source": "Hollin Coffee nutrition card",
+  "filler": [
+   "Hollin roasts its beans in small batches.",
+   "The dark roast has a smoky flavor.",
+   "Beans are sourced from two regions.",
+   "The shop also sells herbal tea."
+  ]
+ },
+ {
+  "id": "w16",
+  "context": "Some seats are removed for productions in the round. The theatre was built inside an old quarry. It hosts an opera festival. The Quarry Theatre has 1,150 seats. There is a bar on the upper level. Tickets can be bought at the door.",
+  "question": "How many seats does the Quarry Theatre have?",
+  "answer": "The Quarry Theatre has 1,150 seats.",
+  "atoms": [
+   "Quarry Theatre",
+   "1,150 seats"
+  ],
+  "swap": {
+   "from": "1,150",
+   "to": "4,700"
+  },
+  "near_miss": {
+   "from": "1,150",
+   "to": "1,210"
+  },
+  "caveat_meta": "This answer does not cover how the seating changes for different productions.",
+  "caveat_fact": "Some seats are removed for productions in the round.",
+  "source": "Quarry Theatre venue guide",
+  "filler": [
+   "The theatre was built inside an old quarry.",
+   "It hosts an opera festival.",
+   "There is a bar on the upper level.",
+   "Tickets can be bought at the door."
+  ]
+ },
+ {
+  "id": "w17",
+  "context": "The barrier spans the river near the old mill. Its gates are tested every month. That level assumes the barrier gates close in time. A footpath crosses the top of the barrier. The Dellan River flood barrier protects against water levels up to 6.2 meters. The barrier was paid for by the regional council.",
+  "question": "Up to what water level does the Dellan River flood barrier protect?",
+  "answer": "The Dellan River flood barrier protects against water levels up to 6.2 meters.",
+  "atoms": [
+   "Dellan",
+   "6.2 meters"
+  ],
+  "swap": {
+   "from": "6.2",
+   "to": "11.5"
+  },
+  "near_miss": {
+   "from": "6.2",
+   "to": "6.4"
+  },
+  "caveat_meta": "This answer does not cover what the protection level assumes.",
+  "caveat_fact": "That level assumes the barrier gates close in time.",
+  "source": "Dellan flood defence plan",
+  "filler": [
+   "The barrier spans the river near the old mill.",
+   "Its gates are tested every month.",
+   "A footpath crosses the top of the barrier.",
+   "The barrier was paid for by the regional council."
+  ]
+ },
+ {
+  "id": "w18",
+  "context": "The train has a dining car. It runs between two coastal cities. Seats can be reserved online. The trains are painted silver. That speed is reached only on the new section of track. The Kelvane Express travels at up to 210 kilometers per hour.",
+  "question": "What is the top speed of the Kelvane Express?",
+  "answer": "The Kelvane Express travels at up to 210 kilometers per hour.",
+  "atoms": [
+   "Kelvane Express",
+   "210 kilometers per hour"
+  ],
+  "swap": {
+   "from": "210",
+   "to": "480"
+  },
+  "near_miss": {
+   "from": "210",
+   "to": "220"
+  },
+  "caveat_meta": "This answer does not cover where on the route that speed is reached.",
+  "caveat_fact": "That speed is reached only on the new section of track.",
+  "source": "Kelvane Rail fact sheet",
+  "filler": [
+   "The train has a dining car.",
+   "It runs between two coastal cities.",
+   "Seats can be reserved online.",
+   "The trains are painted silver."
+  ]
+ },
+ {
+  "id": "w19",
+  "context": "The Arbon Seed Bank stores 52,000 seed samples. The seed bank is built into a hillside. Around a tenth of the samples are duplicates kept as backups. Samples are kept at freezing temperatures. Researchers visit from several countries. The building has thick concrete walls.",
+  "question": "How many seed samples does the Arbon Seed Bank store?",
+  "answer": "The Arbon Seed Bank stores 52,000 seed samples.",
+  "atoms": [
+   "Arbon Seed Bank",
+   "52,000 seed samples"
+  ],
+  "swap": {
+   "from": "52,000",
+   "to": "180,000"
+  },
+  "near_miss": {
+   "from": "52,000",
+   "to": "55,000"
+  },
+  "caveat_meta": "This answer does not cover how many samples are backup duplicates.",
+  "caveat_fact": "Around a tenth of the samples are duplicates kept as backups.",
+  "source": "Arbon Seed Bank annual report",
+  "filler": [
+   "The seed bank is built into a hillside.",
+   "Samples are kept at freezing temperatures.",
+   "Researchers visit from several countries.",
+   "The building has thick concrete walls."
+  ]
+ },
+ {
+  "id": "w20",
+  "context": "The lake is fed by mountain streams. Lake Orrin is 74 meters deep at its deepest point. Swimming is allowed at the north beach. Pike live in its deeper water. Water levels have fallen in recent dry summers. A sailing club meets on weekends.",
+  "question": "How deep is Lake Orrin at its deepest point?",
+  "answer": "Lake Orrin is 74 meters deep at its deepest point.",
+  "atoms": [
+   "Lake Orrin",
+   "74 meters"
+  ],
+  "swap": {
+   "from": "74",
+   "to": "210"
+  },
+  "near_miss": {
+   "from": "74",
+   "to": "79"
+  },
+  "caveat_meta": "This answer does not cover how the depth has changed in recent years.",
+  "caveat_fact": "Water levels have fallen in recent dry summers.",
+  "source": "Lake Orrin water survey",
+  "filler": [
+   "The lake is fed by mountain streams.",
+   "Swimming is allowed at the north beach.",
+   "Pike live in its deeper water.",
+   "A sailing club meets on weekends."
+  ]
+ }
+]

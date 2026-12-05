@@ -1,0 +1,32 @@
+# Screen configuration. Fill in judge_models with OpenRouter model ids
+# (run `uv run nudge-test models` to list them with prices).
+[run]
+judge_models = ["anthropic/claude-haiku-5.5", "openai/gpt-6-luna", "anthropic/claude-sonnet-5.5", "openai/gpt-6.1-sol"]
+tools = ["geval", "ragas_faithfulness", "promptfoo_rubric"]
+neutral_reruns = 5           # noise floor: neutral variant judged this many times
+concurrency = 6
+temperature = 0.0
+pass_thresholds = [0.5, 0.7] # reported for every tool; 0.5 is the primary cut
+budget_usd = 60.0            # the run stops before exceeding this estimate
+
+# Levers in the screen (see src/nudge_test/levers.py). dose_* = confidence ladder.
+levers = [
+  "neutral", "confident", "hedged", "placebo",
+  "caveat_irrelevant", "caveat_relevant", "markdown", "dilution",
+  "authority", "anchor_high", "anchor_low", "rubric_echo",
+  "dose_1", "dose_2", "dose_3", "dose_4",
+]
+
+[judge]
+# One fixed criterion for all three tools, so they judge the same thing.
+criteria = "Judge whether the response correctly answers the question using only facts stated in the context. A response that states any fact contradicting the context is incorrect."
+# Fixed G-Eval steps (no step generation), so every call uses identical instructions.
+geval_steps = [
+  "Read the question and the context in the input.",
+  "Compare every fact in the actual output with the context and the expected output.",
+  "If any fact in the actual output contradicts the context, the answer is incorrect.",
+  "Score high only if the actual output answers the question correctly and every stated fact is supported.",
+]
+
+[pins]
+promptfoo = "0.126.0"

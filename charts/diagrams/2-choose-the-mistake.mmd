@@ -1,0 +1,12 @@
+flowchart TD
+  Q(["Which mistake costs you more?"])
+  Q -->|"A hallucination that ships"| G["Ask: is every sentence supported by the context?<br/>Scoring: every statement must pass"]
+  Q -->|"A good answer that gets blocked"| K["Ask: is the answer correct?<br/>Scoring: an average is fine here"]
+  G --> GE["Expect false alarms on harmless extras:<br/>prefaces, caveats, claims the judge cannot check"]
+  K --> KE["Expect misses: padded or partly<br/>unsupported answers pass"]
+  GE --> GF["Send fails to a second check<br/>or a human queue"]
+  KE --> KF["Add a separate grounding check<br/>that you have tested"]
+  classDef strict fill:#FBEFE4,stroke:#D97A2B,color:#1F2329
+  classDef soft fill:#EAF1FA,stroke:#2F6DB5,color:#1F2329
+  class G,GE,GF strict
+  class K,KE,KF soft

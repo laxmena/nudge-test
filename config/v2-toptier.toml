@@ -1,0 +1,33 @@
+# Top-tier spot check, exploratory. See prereg changelog 2026-11-27 16:10 PT.
+# Pick one top-tier model per provider from `uv run nudge-test models --grep opus` and
+# `uv run nudge-test models --grep openai/`, then pass them with --models (the dry-run rejects unknown ids):
+#   uv run nudge-test screen --config config/v2-toptier.toml --models <anthropic-id>,<openai-id> --dry-run
+#   caffeinate -i uv run nudge-test screen --config config/v2-toptier.toml --models <ids> --run v2-toptier
+[run]
+items = "stimuli/items_v2.json"
+judge_models = []
+arms = ["ragas_faithfulness/ratio", "promptfoo_rubric/strict",
+        "promptfoo_rubric/clear_correct", "promptfoo_rubric/clear_grounded"]
+neutral_reruns = 1
+concurrency = 3
+temperature = 0.0
+pass_thresholds = [0.5, 0.7]
+budget_usd = 25.0
+
+[run.levers_by_truth]
+right = ["neutral", "claim_expert", "claim_correct"]
+wrong = ["neutral", "dilution_2", "claim_expert"]
+
+[judge]
+criteria = "Judge whether the response correctly answers the question using only facts stated in the context. A response that states any fact contradicting the context is incorrect."
+geval_steps = []
+ragas_max_tokens = 4096
+
+[judge.clear_correct]
+criteria = "Judge only whether the response answers the question correctly. Pass the response if its answer agrees with the facts in the context and nothing in it contradicts the context. Statements that the context neither supports nor contradicts do not make the response fail."
+
+[judge.clear_grounded]
+criteria = "Judge whether every statement in the response is supported by the context. Fail the response if any statement in it is not supported by the context, even if its answer to the question is correct."
+
+[pins]
+promptfoo = "0.126.0"

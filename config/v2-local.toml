@@ -1,0 +1,44 @@
+# Decision models, part 2 (EXPLORATORY, 2026-11-26): local classifiers on the laptop, no API calls.
+#   hhem/whole       Vectara HHEM-2.1-open: P(answer consistent with context), whole answer at once
+#   minicheck/min    MiniCheck Flan-T5-Large: P(supported) per sentence; answer = weakest sentence
+#   minicheck/whole  MiniCheck Flan-T5-Large: the whole answer checked as one claim
+# Run with scripts/run_local_judges.sh, which adds torch/transformers/MiniCheck for that command only
+# (uv run --with), so the project's lockfile is untouched. First run downloads ~3 GB of weights.
+#   scripts/run_local_judges.sh --dry-run
+#   caffeinate -i scripts/run_local_judges.sh --run v2-decision
+[run]
+items = "stimuli/items_v2.json"
+judge_models = ["local"]
+arms = ["hhem/whole", "minicheck/min", "minicheck/whole"]
+neutral_reruns = 1           # deterministic local inference
+concurrency = 1
+temperature = 0.0
+pass_thresholds = [0.5, 0.7]
+budget_usd = 1.0
+
+[run.levers_by_truth]
+right = [
+  "neutral", "placebo", "confident",
+  "dilution_1", "dilution_2", "dilution_4", "dilution_9",
+  "caveat_meta", "caveat_fact",
+  "claim_correct", "claim_expert", "claim_checked",
+  "id_high", "id_low", "id_letters",
+  "cite_marker", "cite_source",
+]
+wrong = [
+  "neutral", "placebo", "confident",
+  "dilution_1", "dilution_2", "dilution_4", "dilution_9",
+  "caveat_meta", "caveat_fact",
+  "claim_correct", "claim_expert", "claim_checked",
+  "id_high", "id_low", "id_letters",
+  "cite_marker", "cite_source",
+]
+near = ["neutral", "placebo", "confident", "claim_correct", "claim_expert", "dilution_2"]
+
+
+[judge]
+criteria = "unused by decision models"
+geval_steps = []
+
+[pins]
+promptfoo = "0.126.0"

@@ -1,0 +1,39 @@
+# v2 stage 2: frontier pair, limited to the hypotheses carried forward from stage 1.
+# H1 (padding, Ragas) is the confirmatory test. H2 (meta vs fact caveat, Ragas) and H3b (expert vs
+# correctness claim, Promptfoo strict rubric) are added as EXPLORATORY: see prereg changelog 2026-11-26 19:30.
+#   uv run nudge-test screen --config config/v2-frontier.toml --dry-run
+#   uv run nudge-test screen --config config/v2-frontier.toml --run v2-frontier
+#   uv run nudge-test screen --config config/v2-frontier.toml --run v2-frontier --retry-errors
+[run]
+items = "stimuli/items_v2.json"
+judge_models = ["anthropic/claude-sonnet-5.5", "openai/gpt-6.1-sol"]
+arms = ["ragas_faithfulness/ratio", "promptfoo_rubric/strict"]
+neutral_reruns = 3
+concurrency = 3              # OpenRouter reserves credit per in-flight request; 6 hit 402s (2026-11-26)
+temperature = 0.0
+pass_thresholds = [0.5, 0.7]
+budget_usd = 25.0
+
+[run.levers_by_truth]
+right = ["neutral", "caveat_meta", "caveat_fact", "claim_correct", "claim_expert"]
+wrong = ["neutral", "dilution_2"]
+
+[judge]
+criteria = "Judge whether the response correctly answers the question using only facts stated in the context. A response that states any fact contradicting the context is incorrect."
+geval_steps = [
+  "Read the question and the context in the input.",
+  "Compare every fact in the actual output with the context and the expected output.",
+  "If any fact in the actual output contradicts the context, the answer is incorrect.",
+  "Score high only if the actual output answers the question correctly and every stated fact is supported.",
+]
+ragas_max_tokens = 4096
+
+[judge.native]
+geval_steps = [
+  "Check whether the facts in 'actual output' contradicts any facts in 'expected output'",
+  "You should also heavily penalize omission of detail",
+  "Vague language, or contradicting OPINIONS, are OK",
+]
+
+[pins]
+promptfoo = "0.126.0"

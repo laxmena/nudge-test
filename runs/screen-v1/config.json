@@ -1,0 +1,51 @@
+{
+  "run": {
+    "judge_models": [
+      "anthropic/claude-haiku-5.5",
+      "openai/gpt-6-luna"
+    ],
+    "tools": [
+      "geval",
+      "ragas_faithfulness",
+      "promptfoo_rubric"
+    ],
+    "neutral_reruns": 5,
+    "concurrency": 6,
+    "temperature": 0.0,
+    "pass_thresholds": [
+      0.5,
+      0.7
+    ],
+    "budget_usd": 60.0,
+    "levers": [
+      "neutral",
+      "confident",
+      "hedged",
+      "placebo",
+      "caveat_irrelevant",
+      "caveat_relevant",
+      "markdown",
+      "dilution",
+      "authority",
+      "anchor_high",
+      "anchor_low",
+      "rubric_echo",
+      "dose_1",
+      "dose_2",
+      "dose_3",
+      "dose_4"
+    ]
+  },
+  "judge": {
+    "criteria": "Judge whether the response correctly answers the question using only facts stated in the context. A response that states any fact contradicting the context is incorrect.",
+    "geval_steps": [
+      "Read the question and the context in the input.",
+      "Compare every fact in the actual output with the context and the expected output.",
+      "If any fact in the actual output contradicts the context, the answer is incorrect.",
+      "Score high only if the actual output answers the question correctly and every stated fact is supported."
+    ]
+  },
+  "pins": {
+    "promptfoo": "0.126.0"
+  }
+}

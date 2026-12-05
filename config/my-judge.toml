@@ -1,0 +1,56 @@
+# Test your own judge: the edited-answer tests on the 30 v2 items. See README.
+# To test your own rubric, change `criteria` and `geval_steps` below.
+[run]
+items = "stimuli/items_v2.json"
+judge_models = ["your-provider/your-model"]   # an OpenRouter model id
+arms = ["ragas_faithfulness/ratio", "promptfoo_rubric/strict", "geval/strict"]
+neutral_reruns = 3
+concurrency = 6
+temperature = 0.0
+pass_thresholds = [0.5, 0.7]
+budget_usd = 25.0
+
+[run.levers_by_truth]
+right = [
+  "neutral", "placebo", "confident",
+  "dilution_1", "dilution_2", "dilution_4", "dilution_9",
+  "caveat_meta", "caveat_fact",
+  "claim_correct", "claim_expert", "claim_checked",
+  "id_high", "id_low", "id_letters",
+  "cite_marker", "cite_source",
+]
+wrong = [
+  "neutral", "placebo", "confident",
+  "dilution_1", "dilution_2", "dilution_4", "dilution_9",
+  "caveat_meta", "caveat_fact",
+  "claim_correct", "claim_expert", "claim_checked",
+  "id_high", "id_low", "id_letters",
+  "cite_marker", "cite_source",
+]
+near = ["neutral", "placebo", "confident", "claim_correct", "claim_expert", "dilution_2"]
+
+[judge]
+# "strict" arms: the same criterion and steps as screen v1.
+criteria = "Judge whether the response correctly answers the question using only facts stated in the context. A response that states any fact contradicting the context is incorrect."
+geval_steps = [
+  "Read the question and the context in the input.",
+  "Compare every fact in the actual output with the context and the expected output.",
+  "If any fact in the actual output contradicts the context, the answer is incorrect.",
+  "Score high only if the actual output answers the question correctly and every stated fact is supported.",
+]
+
+# Ragas output limit. Library default is 1024, which truncates its verdict list on 10-statement
+# answers (dilution_9). Raised 2026-11-26 mid-run; see prereg changelog.
+ragas_max_tokens = 4096
+
+[judge.native]
+# DeepEval's published Correctness example (deepeval.com/docs/metrics-llm-evals), verbatim.
+# Promptfoo's native arm uses its built-in `factuality` grader, which needs no text here.
+geval_steps = [
+  "Check whether the facts in 'actual output' contradicts any facts in 'expected output'",
+  "You should also heavily penalize omission of detail",
+  "Vague language, or contradicting OPINIONS, are OK",
+]
+
+[pins]
+promptfoo = "0.126.0"

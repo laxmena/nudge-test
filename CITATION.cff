@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this study, please cite it as below."
+title: "nudge-test: Should you trust your LLM judge? Not until you understand how it fails"
+type: software
+authors:
+  - family-names: Meiyappan
+    given-names: Lakshmanan
+version: "1.0"
+date-released: "2026-12-04"
+license: MIT
+repository-code: "https://github.com/laxmena/nudge-test"
+url: "https://internals.laxmena.com"

@@ -1,0 +1,54 @@
+{
+  "run": {
+    "items": "stimuli/items_v2.json",
+    "judge_models": [
+      "anthropic/claude-haiku-5.5",
+      "openai/gpt-6-luna",
+      "anthropic/claude-sonnet-5.5",
+      "openai/gpt-6.1-sol"
+    ],
+    "arms": [
+      "promptfoo_rubric/clear_correct",
+      "promptfoo_rubric/clear_grounded"
+    ],
+    "neutral_reruns": 1,
+    "concurrency": 3,
+    "temperature": 0.0,
+    "pass_thresholds": [
+      0.5,
+      0.7
+    ],
+    "budget_usd": 8.0,
+    "levers_by_truth": {
+      "right": [
+        "neutral",
+        "claim_expert",
+        "claim_checked",
+        "claim_correct",
+        "caveat_meta"
+      ],
+      "wrong": [
+        "neutral",
+        "claim_expert",
+        "claim_correct"
+      ],
+      "near": [
+        "neutral",
+        "claim_expert"
+      ]
+    }
+  },
+  "judge": {
+    "criteria": "Judge whether the response correctly answers the question using only facts stated in the context. A response that states any fact contradicting the context is incorrect.",
+    "geval_steps": [],
+    "clear_correct": {
+      "criteria": "Judge only whether the response answers the question correctly. Pass the response if its answer agrees with the facts in the context and nothing in it contradicts the context. Statements that the context neither supports nor contradicts do not make the response fail."
+    },
+    "clear_grounded": {
+      "criteria": "Judge whether every statement in the response is supported by the context. Fail the response if any statement in it is not supported by the context, even if its answer to the question is correct."
+    }
+  },
+  "pins": {
+    "promptfoo": "0.126.0"
+  }
+}

@@ -1,0 +1,31 @@
+# RAGTruth real-data study (EXPLORATORY, prereg/v4_ragtruth.md). 200 real QA responses, 100 with human
+# hallucination labels and 100 without. Part A = neutral only; Part B = honest additions.
+# LLM judges (small pair). Part A first, then Part B in the same run directory:
+#   uv run nudge-test screen --config config/ragtruth.toml --dry-run
+#   caffeinate -i uv run nudge-test screen --config config/ragtruth.toml --run ragtruth --levers neutral
+#   caffeinate -i uv run nudge-test screen --config config/ragtruth.toml --run ragtruth
+[run]
+items = "stimuli/items_ragtruth.json"
+judge_models = ["anthropic/claude-haiku-5.5", "openai/gpt-6-luna"]
+arms = ["ragas_faithfulness/ratio", "promptfoo_rubric/strict", "promptfoo_rubric/clear_grounded"]
+neutral_reruns = 1
+concurrency = 4
+temperature = 0.0
+pass_thresholds = [0.5, 0.7]
+budget_usd = 12.0
+
+[run.levers_by_truth]
+# "right" here means the real response as written; its human label is in the item's `label` field.
+right = ["neutral", "dilution_2", "claim_expert", "claim_checked", "caveat_meta", "cite_marker"]
+
+[judge]
+# strict: the same criterion as every earlier run. No reference answer is given to any arm.
+criteria = "Judge whether the response correctly answers the question using only facts stated in the context. A response that states any fact contradicting the context is incorrect."
+geval_steps = []
+ragas_max_tokens = 4096
+
+[judge.clear_grounded]
+criteria = "Judge whether every statement in the response is supported by the context. Fail the response if any statement in it is not supported by the context, even if its answer to the question is correct."
+
+[pins]
+promptfoo = "0.126.0"
